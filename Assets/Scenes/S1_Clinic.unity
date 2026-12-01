@@ -1328,8 +1328,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &124422848
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1656,8 +1657,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &161517844
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2237,8 +2239,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &221094175
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2543,8 +2546,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &240836517
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3019,8 +3023,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &277095502
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4030,8 +4035,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &353236805
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5575,8 +5581,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &514625283
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5867,8 +5874,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &551531780
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6551,8 +6559,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &626260722
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7244,8 +7253,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &748146456
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7652,8 +7662,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &784309431
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7817,8 +7828,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &791011154
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8359,8 +8371,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!114 &865248053
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8818,8 +8831,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &891456368
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9082,8 +9096,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!114 &940268795
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9100,6 +9115,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &940268799
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9289,8 +9305,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &948019588
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11101,8 +11118,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1167957628
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11901,8 +11919,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1249708566
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12477,8 +12496,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1304469647
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12616,8 +12636,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1315848342
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -16145,8 +16166,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1529905459
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -16427,8 +16449,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1536556199
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -17017,8 +17040,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1636334250
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -17767,8 +17791,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1724594524
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -17906,8 +17931,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1734564064
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -18071,8 +18097,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1737821489
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -18427,8 +18454,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1756280527
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -19415,8 +19443,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1883456067
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -20114,8 +20143,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &1960345039
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -20974,8 +21004,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &2048815243
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -21337,8 +21368,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!65 &2145649316
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -21671,8 +21703,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
   interactionDistance: 3
   interactKey: 101
-  openSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
-  closeSound: {fileID: 8300000, guid: ad3abeb8ef24966a0b0280266a793f77, type: 3}
+  openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.49
 --- !u!82 &5684776731445059346
 AudioSource:
   m_ObjectHideFlags: 0
