@@ -20,6 +20,25 @@ public class movementController : MonoBehaviour
     [SerializeField] private ProgressionState progressionState;
     private bool doubleJumpUsed;
 
+    [Header("Platforming")]
+    [Min(0f)] public float coyoteTime = 0.12f;
+    [Min(0f)] public float jumpBufferTime = 0.12f;
+    [Min(0.1f)] public float dreamGravityMultiplier = 0.65f;
+    private float lastGroundedTime = float.NegativeInfinity;
+    private float lastJumpTime = float.NegativeInfinity;
+    private bool groundJumpUsed;
+
+    [Header("Slide (Shift + C / Ctrl)")]
+    [Min(0.05f)] public float slideDuration = 0.5333333f;
+    [Min(0f)] public float slideSpeed = 14f;
+    [Min(0f)] public float traversalCooldown = 0.35f;
+    public bool IsSliding => traversing;
+    private bool traversing;
+    private float traversalElapsed;
+    private float nextTraversalTime;
+    private Vector3 traversalDirection;
+
+
     public Transform groundDetect;
     public float groundDistance = 0.4f;
     public LayerMask groundMask;
@@ -51,7 +70,8 @@ public class movementController : MonoBehaviour
 
     //check if in dream or not, changes ur moveset
     // this is a property (not a field) so it re-checks the current realm every time it's read
-    public bool inDream => ProgressionState.Instance != null && ProgressionState.Instance.CurrentRealm == Realm.Dream;
+    public bool inDream => (progressionState != null ? progressionState : ProgressionState.Instance) is ProgressionState state
+        && state.CurrentRealm == Realm.Dream;
 
     void Awake()
     {
@@ -89,66 +109,66 @@ public class movementController : MonoBehaviour
 
     void Update()
     {
-        // The controller also works when no ground probe or ground layer is configured.
-        onGround = controller.isGrounded;
-        if (groundDetect != null && groundMask.value != 0)
+        if (!controller.enabled || Time.timeScale == 0f) return;
+        bool acceptsInput = !TextInputGuard.IsTyping && Cursor.lockState == CursorLockMode.Locked;
+        Keyboard keyboard = Keyboard.current;
+        if (acceptsInput && keyboard != null && keyboard.escapeKey.wasPressedThisFrame && pausePanel != null)
         {
-            onGround |= Physics.CheckSphere(groundDetect.position, groundDistance,
-                groundMask, QueryTriggerInteraction.Ignore);
+            pausePanel.SetActive(true);
+            return;
         }
 
-        if (onGround)
-        {
-            if (velocity.y < 0f)
-            {
-                velocity.y = -2f;
-            }
+        onGround = controller.isGrounded;
+        if (groundDetect != null && groundMask.value != 0 && velocity.y <= 0f)
+            onGround |= Physics.CheckSphere(groundDetect.position, groundDistance,
+                groundMask, QueryTriggerInteraction.Ignore);
 
+        if (onGround && velocity.y <= 0f)
+        {
+            velocity.y = -2f;
+            lastGroundedTime = Time.time;
             doubleJumpUsed = false;
+            groundJumpUsed = false;
         }
 
         Vector2 input = Vector2.zero;
-        Keyboard keyboard = Keyboard.current;
-
         bool wantsSprint = false;
-        
-        if (keyboard != null)
+        bool wantsCrouch = false;
+        bool pressedCrouch = false;
+        if (acceptsInput && keyboard != null)
         {
-            // Interact with objects (E)
-            if (keyboard.eKey.wasPressedThisFrame)
-            {
-                CastInteract();
-            }
-            // Pause menu (Esc)
-            if (keyboard.escapeKey.wasPressedThisFrame)
-                pausePanel.SetActive(true);
-            // Ternary operators cut down on overhead.
+            if (keyboard.eKey.wasPressedThisFrame) CastInteract();
             input.x = (keyboard.dKey.isPressed || keyboard.rightArrowKey.isPressed ? 1f : 0f)
                 - (keyboard.aKey.isPressed || keyboard.leftArrowKey.isPressed ? 1f : 0f);
             input.y = (keyboard.wKey.isPressed || keyboard.upArrowKey.isPressed ? 1f : 0f)
                 - (keyboard.sKey.isPressed || keyboard.downArrowKey.isPressed ? 1f : 0f);
-
-            bool wantsCrouch = keyboard.leftCtrlKey.isPressed || keyboard.cKey.isPressed;
-            crouching = wantsCrouch || (crouching && !CanStand());
-
+            wantsCrouch = keyboard.leftCtrlKey.isPressed || keyboard.cKey.isPressed;
+            pressedCrouch = keyboard.leftCtrlKey.wasPressedThisFrame || keyboard.cKey.wasPressedThisFrame;
             wantsSprint = keyboard.leftShiftKey.isPressed;
+            if (keyboard.spaceKey.wasPressedThisFrame) lastJumpTime = Time.time;
+        }
+        else lastJumpTime = float.NegativeInfinity;
 
-            if (Keyboard.current.spaceKey.wasPressedThisFrame && !crouching)
+        if (traversing && !acceptsInput) EndTraversal();
+        if (acceptsInput && !traversing && pressedCrouch && wantsSprint && input.y > 0f
+            && onGround && velocity.y <= 0f && Time.time >= nextTraversalTime)
+        {
+            traversing = true;
+            traversalElapsed = 0f;
+            traversalDirection = Vector3.ProjectOnPlane(transform.forward, Vector3.up).normalized;
+        }
+
+        crouching = traversing || wantsCrouch || (currentHeight < standHeight - 0.01f && !CanStand());
+        if (!traversing && !crouching && Time.time - lastJumpTime <= jumpBufferTime)
+        {
+            bool groundJump = !groundJumpUsed && Time.time - lastGroundedTime <= coyoteTime;
+            if (groundJump || (inDream && !onGround && !doubleJumpUsed))
             {
-                bool inDream = ProgressionState.Instance != null &&
-                    ProgressionState.Instance.CurrentRealm == Realm.Dream;
-
-                // Normal grounded jump
-                if (onGround)
-                {
-                    velocity.y = Mathf.Sqrt(jumpHeight * 2f * gravity);
-                }
-                // One additional jump while airborne, but only in Dream
-                else if (inDream && !doubleJumpUsed)
-                {
-                    velocity.y = Mathf.Sqrt(jumpHeight * 2f * gravity);
-                    doubleJumpUsed = true;
-                }
+                velocity.y = Mathf.Sqrt(jumpHeight * 2f * EffectiveGravity);
+                if (!groundJump) doubleJumpUsed = true;
+                groundJumpUsed = true;
+                lastGroundedTime = float.NegativeInfinity;
+                lastJumpTime = float.NegativeInfinity;
             }
         }
 
@@ -156,11 +176,9 @@ public class movementController : MonoBehaviour
 
         input = Vector2.ClampMagnitude(input, 1f);
         Vector3 move = transform.right * input.x + transform.forward * input.y;
-        velocity.y -= gravity * Time.deltaTime;
+        velocity.y -= EffectiveGravity * Time.deltaTime;
         float movementSpeed = speed;
 
-        // Can't sprint while crouched ofc
-            //(though i might add a slide later if u crouch while sprinting -frank)
         if (crouching)
         {
             movementSpeed = crouchSpeed;
@@ -170,8 +188,21 @@ public class movementController : MonoBehaviour
             movementSpeed = sprintSpeed;
         }
 
+        if (traversing)
+        {
+            float duration = Mathf.Max(0.05f, slideDuration);
+            float progress = Mathf.Clamp01(traversalElapsed / duration);
+            move = traversalDirection;
+            movementSpeed = Mathf.Lerp(slideSpeed, crouchSpeed, progress);
+            traversalElapsed += Time.deltaTime;
+        }
+
         CollisionFlags collisions =
             controller.Move((move * movementSpeed + velocity) * Time.deltaTime);
+
+        if (traversing && (traversalElapsed >= Mathf.Max(0.05f, slideDuration)
+            || (collisions & CollisionFlags.Sides) != 0 || !controller.isGrounded))
+            EndTraversal();
 
         if ((collisions & CollisionFlags.Above) != 0 && velocity.y > 0f)
         {
@@ -179,10 +210,22 @@ public class movementController : MonoBehaviour
         }
     }
 
-    // Checks for headroom between the crouched top and the standing top of the capsule.
-    // If the player is not size 2 at standing and 1 at crouching, this functon breaks.
-    // The radius of the character's collider can be decreased, but the height must remain consistent with the crouch and stand heights.
-    // If the player's size must be mutable this must be adjusted. Otherwise it is adequate.  
+    private float EffectiveGravity => Mathf.Max(0.01f, gravity * (inDream ? dreamGravityMultiplier : 1f));
+
+    private void EndTraversal()
+    {
+        traversing = false;
+        nextTraversalTime = Time.time + traversalCooldown;
+    }
+
+    private void OnDisable()
+    {
+        EndTraversal();
+        lastJumpTime = lastGroundedTime = float.NegativeInfinity;
+        velocity = Vector3.zero;
+    }
+
+    // Test only the space above the current capsule, ignoring the player's own colliders.
     bool CanStand()
     {
         float radius = controller.radius * 0.95f;

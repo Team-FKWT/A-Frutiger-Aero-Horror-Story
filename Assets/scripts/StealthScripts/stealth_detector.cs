@@ -64,31 +64,31 @@ public class stealth_detector : MonoBehaviour
         return Vector3.Distance(transform.position, player.transform.position) <= detectionRange;
     }
 
-    // shoots a ray at the player, if it hits anything that isn't the player then the view is blocked
+    // Check both directions: imported, single-sided wall meshes must occlude from
+    // either room, even when Physics.queriesHitBackfaces is disabled.
     protected bool HasLineOfSight()
     {
+        Vector3 origin = transform.position;
         Vector3 target = PlayerCenter();
-        Vector3 direction = target - transform.position;
+        bool blocked = HasSightBlocker(origin, target) || HasSightBlocker(target, origin);
+        Debug.DrawLine(origin, target, blocked ? Color.yellow : Color.red, detectionRate);
+        return !blocked;
+    }
 
-        // triggers are ignored so the camera's view box (and other trigger volumes) don't block the ray
-        RaycastHit[] hits = Physics.RaycastAll(transform.position, direction.normalized, direction.magnitude, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore);
-        System.Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
-
+    private bool HasSightBlocker(Vector3 origin, Vector3 target)
+    {
+        Vector3 direction = target - origin;
+        // Include all layers: Ignore Raycast is a picking convention, not see-through cover.
+        // Trigger volumes still never count as walls.
+        RaycastHit[] hits = Physics.RaycastAll(origin, direction.normalized,
+            direction.magnitude, Physics.AllLayers, QueryTriggerInteraction.Ignore);
         foreach (RaycastHit hit in hits)
         {
-            // skip the detector's own colliders (e.g. the camera lens) so it doesn't block its own view
-            if (hit.transform.IsChildOf(transform))
-            {
+            if (hit.transform.IsChildOf(transform) || hit.transform.IsChildOf(player.transform))
                 continue;
-            }
-
-            bool hitPlayer = hit.transform == player.transform || hit.transform.IsChildOf(player.transform);
-            Debug.DrawLine(transform.position, hit.point, hitPlayer ? Color.red : Color.yellow, detectionRate);
-            return hitPlayer;
+            return true;
         }
-
-        Debug.DrawLine(transform.position, target, Color.red, detectionRate);
-        return true;
+        return false;
     }
 
     // aim at the middle of the player's body instead of their feet so the ray doesn't clip the floor
