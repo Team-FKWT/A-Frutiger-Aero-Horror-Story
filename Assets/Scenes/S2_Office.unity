@@ -14514,6 +14514,115 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4534629966733768301, guid: a86ecd511b7e1614b9a6cbd8466f4c5d, type: 3}
+--- !u!1001 &1645960919
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -67.952156
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.3704161
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.186429
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8044372829190377156, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8782de79c8859c84c9c99412ac474f67, type: 2}
+    - target: {fileID: -6474429849504838797, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 6c9ce412be7921c4b8baa3c654c2388d, type: 2}
+    - target: {fileID: -6341627146065860298, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fb0de4d42ba61358c9a7a97d6dc6fa74, type: 2}
+    - target: {fileID: -4880191044333748931, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 6c9ce412be7921c4b8baa3c654c2388d, type: 2}
+    - target: {fileID: -4776656023932055317, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8782de79c8859c84c9c99412ac474f67, type: 2}
+    - target: {fileID: -2580185269249697466, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8782de79c8859c84c9c99412ac474f67, type: 2}
+    - target: {fileID: -1327499407712364306, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c4cf6a991f9c2024fad09f71d9adde1b, type: 2}
+    - target: {fileID: -607343334547708919, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 650aa093c7d0e1242b2ce4ea9b491d3a, type: 2}
+    - target: {fileID: 919132149155446097, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: m_Name
+      value: OFFICE_ENVIRONMENT
+      objectReference: {fileID: 0}
+    - target: {fileID: 2543992303198400105, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e61d2d113ff115741a65a60d44afd917, type: 2}
+    - target: {fileID: 2966870201822300270, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 650aa093c7d0e1242b2ce4ea9b491d3a, type: 2}
+    - target: {fileID: 8247994413960396516, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3c9cd7a70a4029851b17671e09929e9d, type: 2}
+    - target: {fileID: 9131394491955109793, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8782de79c8859c84c9c99412ac474f67, type: 2}
+    - target: {fileID: 9131733505654208833, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fb0de4d42ba61358c9a7a97d6dc6fa74, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: eecc9491c1dd7a745be81d2e8fc57398, type: 3}
 --- !u!1 &1648474019
 GameObject:
   m_ObjectHideFlags: 0
@@ -21241,6 +21350,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &3547979495414491525
 AudioSource:
   m_ObjectHideFlags: 0
@@ -22736,6 +22846,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &5167228011436775868
 AudioSource:
   m_ObjectHideFlags: 0
@@ -23480,6 +23591,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &5668401884388845761
 AudioSource:
   m_ObjectHideFlags: 0
@@ -24773,6 +24885,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &6653077493124728064
 AudioSource:
   m_ObjectHideFlags: 0
@@ -24916,6 +25029,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &6678330934203989402
 AudioSource:
   m_ObjectHideFlags: 0
@@ -25108,6 +25222,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &6752741059948300546
 AudioSource:
   m_ObjectHideFlags: 0
@@ -25583,6 +25698,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &7109472076581931300
 AudioSource:
   m_ObjectHideFlags: 0
@@ -25762,6 +25878,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &7164198221879750745
 AudioSource:
   m_ObjectHideFlags: 0
@@ -25957,6 +26074,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &7272244217689262624
 AudioSource:
   m_ObjectHideFlags: 0
@@ -26187,6 +26305,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &7357893442492404009
 AudioSource:
   m_ObjectHideFlags: 0
@@ -26365,6 +26484,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &7462784015735197992
 AudioSource:
   m_ObjectHideFlags: 0
@@ -26600,6 +26720,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &7570546609289063867
 AudioSource:
   m_ObjectHideFlags: 0
@@ -26878,6 +26999,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &7787884391933487099
 AudioSource:
   m_ObjectHideFlags: 0
@@ -27314,6 +27436,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &8125845823293746540
 AudioSource:
   m_ObjectHideFlags: 0
@@ -27464,6 +27587,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &8149516295161303164
 AudioSource:
   m_ObjectHideFlags: 0
@@ -27614,6 +27738,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &8186064915766279397
 AudioSource:
   m_ObjectHideFlags: 0
@@ -28368,6 +28493,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &8856797429777301487
 AudioSource:
   m_ObjectHideFlags: 0
@@ -28761,6 +28887,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &8952706846114500506
 AudioSource:
   m_ObjectHideFlags: 0
@@ -28909,6 +29036,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &8984404433484779091
 AudioSource:
   m_ObjectHideFlags: 0
@@ -29222,6 +29350,7 @@ MonoBehaviour:
   interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
+  soundVolume: 0.7
 --- !u!82 &9100042543715951387
 AudioSource:
   m_ObjectHideFlags: 0
@@ -29386,3 +29515,4 @@ SceneRoots:
   - {fileID: 1353904549}
   - {fileID: 1575117747}
   - {fileID: 983126916}
+  - {fileID: 1645960919}
