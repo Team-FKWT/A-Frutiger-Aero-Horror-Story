@@ -19,6 +19,7 @@ public class InteractiveDoor : MonoBehaviour
     public AudioClip openSound;
     [Tooltip("Optional: Drag your door closing sound clip here.")]
     public AudioClip closeSound;
+    [Range(0f, 1f)] public float soundVolume = 0.7f;
 
     private AudioSource audioSource;
 
@@ -78,11 +79,11 @@ public class InteractiveDoor : MonoBehaviour
         // Play open/close sound
         if (isDoorOpen && openSound != null)
         {
-            audioSource.PlayOneShot(openSound);
+            audioSource.PlayOneShot(openSound, soundVolume);
         }
         else if (!isDoorOpen && closeSound != null)
         {
-            audioSource.PlayOneShot(closeSound);
+            audioSource.PlayOneShot(closeSound, soundVolume);
         }
 
         // Hide the door meshes when open, show them when closed

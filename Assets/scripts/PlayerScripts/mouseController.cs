@@ -1,8 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-//test comment
-
 public class mouseController : MonoBehaviour
 {
     public float sensitivity = 100f;
@@ -54,6 +52,14 @@ public class mouseController : MonoBehaviour
         if (cameraTransform != null && cameraTransform != playerBody)
         {
             xRotation = Mathf.Clamp(xRotation - look.y, -90f, 90f);
+        }
+    }
+
+    void LateUpdate()
+    {
+        // Apply the view after movement and mouse input.
+        if (cameraTransform != null && cameraTransform != playerBody)
+        {
             cameraTransform.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
         }
     }
