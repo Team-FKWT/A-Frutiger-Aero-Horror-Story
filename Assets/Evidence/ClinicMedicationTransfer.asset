@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06d1d80faf5840e8a74f02e1301165b1, type: 3}
+  m_Name: ClinicMedicationTransfer
+  m_EditorClassIdentifier: Assembly-CSharp::EvidenceEntry
+  entryId: clinic.medication-transfer
+  title: Patient Room 01 - Medication transfer
+  description: 'SLEEP CLINIC / PATIENT ROOM 01
+
+    MEDICATION TRANSFER NOTICE
+
+
+    Hypnosom is no longer kept in the patient rooms. The remaining supply has been moved to central STORAGE, directly behind the STAFF ROOM.
+
+
+    Storage access requires a staff keycard. The handover note in Patient Room 06 may help you find one.
+
+
+    Please leave this notice for the next shift.'
+  document: {fileID: 0}

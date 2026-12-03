@@ -9,16 +9,30 @@ public class DoorController : PuzzleActor
     // Reference to GameObject to disable
     // TODO actually rotate/move the door
     [SerializeField] public GameObject doorObject;
+    private Renderer[] doorRenderers;
+    private Collider[] doorColliders;
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
-        
+        if (doorObject == gameObject)
+        {
+            doorRenderers = GetComponentsInChildren<Renderer>(true);
+            doorColliders = GetComponentsInChildren<Collider>(true);
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
+        if (doorObject == null) return;
+        // Keep this controller alive when the door mesh is on this same object.
+        // Disabling the whole object would prevent it from closing again.
+        if (doorObject == gameObject)
+        {
+            foreach (var visual in doorRenderers) visual.enabled = !isOpen;
+            foreach (var collider in doorColliders) collider.enabled = !isOpen;
+            return;
+        }
         // If door is supposed to be open and object is still active...
         if (isOpen && doorObject.activeSelf)
         {
@@ -34,10 +48,12 @@ public class DoorController : PuzzleActor
     // All Interactable-layer objects should implement OnInteract() to handle user interaction.
     public void OnInteract(object playerReference)
     {
-        if (!isLocked)
-            {
-            isOpen = !isOpen;
-            }
+        if (isLocked)
+        {
+            ScreenMessage.Show("This door is locked.");
+            return;
+        }
+        isOpen = !isOpen;
     }
     
     // Method to unlock door for lock mechanisms to manipulate

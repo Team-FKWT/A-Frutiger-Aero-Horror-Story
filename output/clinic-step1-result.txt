@@ -1,0 +1,2 @@
+PASS: reception-side clinic door locked; chair-side door open; desk button references locked door.
+Button position: (5.301, 1.338, -12.835)

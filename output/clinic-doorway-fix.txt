@@ -1,0 +1,1 @@
+PASS: full standing player capsule clears both open clinic entrances. Wall and frame collision follows the mesh openings.

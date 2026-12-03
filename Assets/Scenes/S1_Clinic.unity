@@ -168,6 +168,28 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -3800518785397781666, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+--- !u!114 &11383005 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 130645710193063266, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
+  m_PrefabInstance: {fileID: 543962300}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05e47ff83ce4ad88546c8204c846f76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EvidenceLogUI
+--- !u!114 &11383006 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9161414312816348107, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
+  m_PrefabInstance: {fileID: 543962300}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85495f9801234e49b6a391d515bfac2e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EvidenceLog
 --- !u!1 &11527018 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -4844144493911080856, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -463,6 +485,96 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.50256646, y: 0.48778182, z: 0}
   m_Center: {x: 0, y: -0.000000059604645, z: 0}
+--- !u!1 &36535859
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 36535860}
+  - component: {fileID: 36535862}
+  - component: {fileID: 36535861}
+  m_Layer: 0
+  m_Name: Medication transfer paper
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &36535860
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 36535859}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.34, y: 0.012, z: 0.28}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 446918096}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &36535861
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 36535859}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: d46d4deceaaa2b148a9c44c774bfc36b, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &36535862
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 36535859}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &42160481 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4137295790094356312, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -930,6 +1042,96 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.0069243, y: 0.38630527, z: 0.3576779}
   m_Center: {x: 0, y: 0, z: -0.00000023841858}
+--- !u!1 &79752613
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 79752614}
+  - component: {fileID: 79752616}
+  - component: {fileID: 79752615}
+  m_Layer: 0
+  m_Name: Release housing
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &79752614
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79752613}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.42, y: 0.1, z: 0.34}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 378374773}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &79752615
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79752613}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 6fb5844bdeb781a43847cee00c2a2b7d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &79752616
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79752613}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &79936010 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9194502996434502022, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -1326,8 +1528,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -1532,7 +1732,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'w a s d = move | space = jump | ctrl / c = crouch | shift = sprint | e = interact | q = swap realm | j = evidence log'
+  m_text: w a s d = move | space = jump | ctrl / c = crouch | shift = sprint | e = interact | q = swap realm | j = evidence log
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1655,8 +1855,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -2237,8 +2435,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -2544,8 +2740,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -3021,8 +3215,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -3295,6 +3487,110 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.3564398, y: 0.022278747, z: 0.044556882}
   m_Center: {x: 0, y: 0.000000059604645, z: 0}
+--- !u!1 &299330175
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 299330178}
+  - component: {fileID: 299330177}
+  - component: {fileID: 299330176}
+  m_Layer: 0
+  m_Name: Patient Room 01 sign
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!102 &299330176
+TextMesh:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 299330175}
+  m_Text: PATIENT ROOM 01
+  m_OffsetZ: 0
+  m_CharacterSize: 0.045
+  m_LineSpacing: 1
+  m_Anchor: 4
+  m_Alignment: 1
+  m_TabSize: 4
+  m_FontSize: 48
+  m_FontStyle: 0
+  m_RichText: 1
+  m_Font: {fileID: 0}
+  m_Color:
+    serializedVersion: 2
+    rgba: 4291601946
+--- !u!23 &299330177
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 299330175}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!4 &299330178
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 299330175}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 5.140585, y: 2.5531826, z: -4.2432394}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &301642180 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -3441748351479170936, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -4033,8 +4329,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -4387,6 +4681,77 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!1 &378374770
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 378374773}
+  - component: {fileID: 378374772}
+  - component: {fileID: 378374771}
+  m_Layer: 6
+  m_Name: Clinic desk unlock button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &378374771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 378374770}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce4bd84895b1d2b4a931d04f965c998d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClinicDeskButton
+  clinicDoor: {fileID: 940268804}
+  indicator: {fileID: 1404179449}
+--- !u!65 &378374772
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 378374770}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.44, y: 0.24, z: 0.36}
+  m_Center: {x: 0, y: 0.04, z: 0}
+--- !u!4 &378374773
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 378374770}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.301219, y: 1.3382645, z: -12.834553}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 79752614}
+  - {fileID: 1404179451}
+  - {fileID: 939238155}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &388772572 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3926569648038525342, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -5011,6 +5376,91 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.093826905, y: 0.10634781, z: 0.07671783}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &446918092
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 446918096}
+  - component: {fileID: 446918095}
+  - component: {fileID: 446918094}
+  - component: {fileID: 446918093}
+  m_Layer: 6
+  m_Name: Patient Room 01 - medication transfer note
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &446918093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 446918092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7fac1e19782c3c4293325160ff9b0a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EvidenceInteraction
+  log: {fileID: 11383006}
+  entry: {fileID: 11400000, guid: 6484eba41a137644aa48a56c2126337d, type: 2}
+  reader: {fileID: 11383005}
+--- !u!114 &446918094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 446918092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70ca5d4928f96a7419316a9615548d03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RealmDependentObject
+  existsIn: 0
+--- !u!65 &446918095
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 446918092}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.34, y: 0.05, z: 0.28}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &446918096
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 446918092}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 10.0777445, y: 1.2113763, z: -7.9563236}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 36535860}
+  - {fileID: 827664365}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &455528264 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -7643975244876144897, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -5579,8 +6029,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -5738,23 +6186,23 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 130645710193063266, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
       propertyPath: player
-      value:
+      value: 
       objectReference: {fileID: 1086341975}
     - target: {fileID: 2950499118711411555, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
       propertyPath: player
-      value:
+      value: 
       objectReference: {fileID: 1086341975}
     - target: {fileID: 4404778229258381050, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
       propertyPath: player
-      value:
+      value: 
       objectReference: {fileID: 1086341975}
     - target: {fileID: 4404778229258381050, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
       propertyPath: spatialPreview
-      value:
+      value: 
       objectReference: {fileID: 1536556200}
     - target: {fileID: 6327748753493761041, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
       propertyPath: OutputAudioMixerGroup
-      value:
+      value: 
       objectReference: {fileID: 136189029682521636, guid: 34bea51644b588d488a42ac7cbc567a7, type: 2}
     - target: {fileID: 7056686328576368171, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5872,8 +6320,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -6557,8 +7003,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -7251,8 +7695,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -7660,8 +8102,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -7826,8 +8266,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -8079,6 +8517,114 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.1803778, y: 0.27628833, z: 0.268311}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &827664364
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 827664365}
+  - component: {fileID: 827664367}
+  - component: {fileID: 827664366}
+  m_Layer: 0
+  m_Name: Readable clue label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &827664365
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 827664364}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.5, y: 0.5, z: -0.5, w: 0.5}
+  m_LocalPosition: {x: 0, y: 0.008, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 446918096}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!102 &827664366
+TextMesh:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 827664364}
+  m_Text: 'SLEEP CLINIC
+
+    MEDICATION TRANSFER
+
+    [E] READ'
+  m_OffsetZ: 0
+  m_CharacterSize: 0.014
+  m_LineSpacing: 1
+  m_Anchor: 4
+  m_Alignment: 1
+  m_TabSize: 4
+  m_FontSize: 48
+  m_FontStyle: 0
+  m_RichText: 1
+  m_Font: {fileID: 0}
+  m_Color:
+    serializedVersion: 2
+    rgba: 4280885002
+--- !u!23 &827664367
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 827664364}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &833208139 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5455283945764019624, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -8352,7 +8898,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7f832d303b29f49bbbf21d3acc33948f, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorController
   isLocked: 1
   isOpen: 0
@@ -8367,10 +8913,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -8384,7 +8928,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8788ccf39d1ceff449b9959b1c225bff, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorAudioFeedback
 --- !u!114 &865248054
 MonoBehaviour:
@@ -8396,7 +8940,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4b14838fa146ec64ca07191c67d3a6b5, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioCueEmitter
   cue: {fileID: 11400000, guid: c23d3d8c2d07c7f47ae590736c379efb, type: 2}
   spatialBlend: 1
@@ -8829,8 +9373,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -8952,6 +9494,21 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &891456373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 891456355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f832d303b29f49bbbf21d3acc33948f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  isLocked: 0
+  isOpen: 0
+  doorObject: {fileID: 891456355}
 --- !u!1 &893259477 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -1014935266765750221, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -9077,6 +9634,112 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.5153749, y: 0.7096525, z: 0}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &939238154
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 939238155}
+  - component: {fileID: 939238157}
+  - component: {fileID: 939238156}
+  m_Layer: 0
+  m_Name: Desk release label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &939238155
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 939238154}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -0.214, y: 0.015, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 378374773}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!102 &939238156
+TextMesh:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 939238154}
+  m_Text: 'CLINIC DOOR
+
+    [E] UNLOCK'
+  m_OffsetZ: 0
+  m_CharacterSize: 0.017
+  m_LineSpacing: 1
+  m_Anchor: 4
+  m_Alignment: 1
+  m_TabSize: 4
+  m_FontSize: 40
+  m_FontStyle: 0
+  m_RichText: 1
+  m_Font: {fileID: 0}
+  m_Color:
+    serializedVersion: 2
+    rgba: 4294967295
+--- !u!23 &939238157
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 939238154}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &940268785 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -8327251159905515714, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -9089,13 +9752,11 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 940268785}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -9111,8 +9772,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -9234,6 +9893,21 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &940268804
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 940268785}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f832d303b29f49bbbf21d3acc33948f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  isLocked: 1
+  isOpen: 0
+  doorObject: {fileID: 940268785}
 --- !u!1 &945162691 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -2209666641425144433, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -9303,8 +9977,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -10565,7 +11237,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -5476391515056543620, guid: 2befd1539f9e7478f8e11ac5afa6a9ae, type: 3}
       propertyPath: OutputAudioMixerGroup
-      value:
+      value: 
       objectReference: {fileID: 136189029682521636, guid: 34bea51644b588d488a42ac7cbc567a7, type: 2}
     - target: {fileID: 1059205035229911061, guid: 2befd1539f9e7478f8e11ac5afa6a9ae, type: 3}
       propertyPath: m_LocalScale.x
@@ -10688,7 +11360,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8e4ac756fe3e37132a5fdaac81cbc67e, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::movementController
 --- !u!114 &1086341976
 MonoBehaviour:
@@ -11116,8 +11788,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -11138,7 +11808,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 0.3011505, y: 0.71852005, z: 0.024112701}
   m_Center: {x: 0, y: -0.000000029802322, z: 0}
@@ -11239,6 +11909,28 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!64 &1167957633
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1167957615}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7249055619399597965, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
 --- !u!1 &1169218039 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4667804767083644315, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -11686,7 +12378,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8788ccf39d1ceff449b9959b1c225bff, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorAudioFeedback
 --- !u!114 &1230937502
 MonoBehaviour:
@@ -11698,7 +12390,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4b14838fa146ec64ca07191c67d3a6b5, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioCueEmitter
   cue: {fileID: 11400000, guid: c23d3d8c2d07c7f47ae590736c379efb, type: 2}
   spatialBlend: 1
@@ -11917,8 +12609,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -12494,8 +13184,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -12634,8 +13322,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -13202,6 +13888,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 04265347d84def74ba9830d6d61f2763, type: 2}
     - target: {fileID: -8327251159905515714, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -8327251159905515714, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       propertyPath: m_TagString
       value: Door
       objectReference: {fileID: 0}
@@ -13229,6 +13919,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: f1e1b9aa06b83429baa54cf9268b9bd3, type: 2}
+    - target: {fileID: -7803289047187440774, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -7803289047187440774, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       propertyPath: m_TagString
       value: Door
@@ -13281,6 +13975,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: f1e1b9aa06b83429baa54cf9268b9bd3, type: 2}
+    - target: {fileID: -5446077436781305343, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a1087e07f0be32f49bb95dd329a8136d, type: 2}
     - target: {fileID: -5371271784971810985, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -13385,6 +14083,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: f1e1b9aa06b83429baa54cf9268b9bd3, type: 2}
+    - target: {fileID: -2217358002924698393, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: -1728498891040713501, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -13433,6 +14135,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: f1e1b9aa06b83429baa54cf9268b9bd3, type: 2}
+    - target: {fileID: 182031394077731511, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 182031394077731511, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       propertyPath: m_TagString
       value: Door
@@ -13581,6 +14287,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Door
       objectReference: {fileID: 0}
+    - target: {fileID: 6416802197543748398, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a1087e07f0be32f49bb95dd329a8136d, type: 2}
     - target: {fileID: 6697301243843043653, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       propertyPath: m_TagString
       value: Door
@@ -13621,6 +14331,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 04265347d84def74ba9830d6d61f2763, type: 2}
+    - target: {fileID: 8001381566782033605, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a1087e07f0be32f49bb95dd329a8136d, type: 2}
     - target: {fileID: 8053482524835120338, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -13739,6 +14453,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8327251159905515714, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       insertIndex: -1
       addedObject: {fileID: 940268800}
+    - targetCorrespondingSourceObject: {fileID: -8327251159905515714, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 940268804}
     - targetCorrespondingSourceObject: {fileID: 8702856889016450851, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1163080016}
@@ -13778,6 +14495,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5140394961553898337, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1734564065}
+    - targetCorrespondingSourceObject: {fileID: 5140394961553898337, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1734564069}
     - targetCorrespondingSourceObject: {fileID: 6698275529429286118, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1167957624}
@@ -13787,6 +14507,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6698275529429286118, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1167957629}
+    - targetCorrespondingSourceObject: {fileID: 6698275529429286118, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1167957633}
     - targetCorrespondingSourceObject: {fileID: 4587291415655483367, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1960345030}
@@ -14339,6 +15062,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -7803289047187440774, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       insertIndex: -1
       addedObject: {fileID: 891456369}
+    - targetCorrespondingSourceObject: {fileID: -7803289047187440774, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 891456373}
     - targetCorrespondingSourceObject: {fileID: 5790896555830716966, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
       insertIndex: -1
       addedObject: {fileID: 790867049}
@@ -15173,6 +15899,96 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
   m_PrefabInstance: {fileID: 1402828209}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1404179448
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1404179451}
+  - component: {fileID: 1404179450}
+  - component: {fileID: 1404179449}
+  m_Layer: 0
+  m_Name: Red release button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!23 &1404179449
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1404179448}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 65e6d7946d7b1194d858fb9ad4930865, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1404179450
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1404179448}
+  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &1404179451
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1404179448}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.08, z: 0}
+  m_LocalScale: {x: 0.23, y: 0.035, z: 0.23}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 378374773}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1407939280 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -8322405479417429556, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -16164,8 +16980,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -16305,7 +17119,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorController
   isLocked: 0
-  isOpen: 0
+  isOpen: 1
   doorObject: {fileID: 1536556181}
 --- !u!114 &1536556190
 MonoBehaviour:
@@ -16442,13 +17256,11 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1536556181}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -16469,7 +17281,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 0.25948912, y: 0.6426763, z: 0.043792035}
   m_Center: {x: 0.00000011920929, y: 0, z: 0}
@@ -16483,7 +17295,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4b14838fa146ec64ca07191c67d3a6b5, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioCueEmitter
   cue: {fileID: 11400000, guid: c23d3d8c2d07c7f47ae590736c379efb, type: 2}
   spatialBlend: 1
@@ -16499,7 +17311,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8788ccf39d1ceff449b9959b1c225bff, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorAudioFeedback
 --- !u!1 &1541244840 stripped
 GameObject:
@@ -17038,8 +17850,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -17789,8 +18599,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -17929,8 +18737,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -17951,7 +18757,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 0.30115044, y: 0.71852005, z: 0.024112701}
   m_Center: {x: 0, y: -0.000000029802322, z: 0}
@@ -18052,6 +18858,28 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!64 &1734564069
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1734564051}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4780928456021830789, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
 --- !u!1 &1736777944 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -5148003832621583250, guid: 9669104e6210d8e41b67293210c7c563, type: 3}
@@ -18095,8 +18923,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -18452,8 +19278,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -18933,7 +19757,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 2.1573205, y: 1.155122, z: 0.044556882}
   m_Center: {x: 0, y: 0, z: 0}
@@ -18954,7 +19778,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 2.1573205, y: 1.155122, z: 0.044556882}
   m_Center: {x: 0, y: 0, z: 0}
@@ -19441,8 +20265,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -20141,8 +20963,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -21002,8 +21822,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -21366,8 +22184,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -21701,8 +22517,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.49
@@ -21877,3 +22691,6 @@ SceneRoots:
   - {fileID: 1991920466}
   - {fileID: 1763301696}
   - {fileID: 543962300}
+  - {fileID: 378374773}
+  - {fileID: 446918096}
+  - {fileID: 299330178}

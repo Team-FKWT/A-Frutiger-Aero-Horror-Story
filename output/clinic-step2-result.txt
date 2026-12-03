@@ -1,0 +1,2 @@
+PASS: Room 01 clue placed beside bed; E ray reaches note; reader and evidence references assigned; clue registered for persistent rereading; room door uses aimed interaction.
+(10.08, 1.21, -7.96)

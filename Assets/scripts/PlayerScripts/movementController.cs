@@ -293,12 +293,33 @@ public class movementController : MonoBehaviour
 
         RaycastHit hitData;
 
+        // Imported doors can have their collider on a child or on the Default layer.
+        // Only the first solid surface under the crosshair can be a door target.
+        if (Physics.Raycast(ray, out RaycastHit surface, InteractDistance, ~0, QueryTriggerInteraction.Ignore))
+        {
+            DoorController door = surface.collider.GetComponentInParent<DoorController>();
+            if (door != null)
+            {
+                door.OnInteract(gameObject);
+                return;
+            }
+            InteractiveDoor legacyDoor = surface.collider.GetComponentInParent<InteractiveDoor>();
+            if (legacyDoor != null)
+            {
+                legacyDoor.OnInteract(gameObject);
+                return;
+            }
+        }
+
         if (Physics.Raycast(
             ray,
             out hitData,
             InteractDistance,
             interactableMask))
         {
+            // A door behind a wall must not be reached by the pickup-only layer mask.
+            if (hitData.collider.GetComponentInParent<DoorController>() != null ||
+                hitData.collider.GetComponentInParent<InteractiveDoor>() != null) return;
             Debug.Log("Interacting with: " + hitData.transform.name);
 
             hitData.transform.SendMessage(
