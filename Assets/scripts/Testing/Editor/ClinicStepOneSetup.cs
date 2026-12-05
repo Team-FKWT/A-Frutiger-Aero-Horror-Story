@@ -108,7 +108,7 @@ public static class ClinicStepOneSetup
         collider.center = Vector3.up * 0.04f;
         Part("Release housing", PrimitiveType.Cube, button.transform, new Vector3(0.42f, 0.10f, 0.34f), Vector3.zero, new Color(0.15f, 0.18f, 0.20f));
         var cap = Part("Red release button", PrimitiveType.Cylinder, button.transform, new Vector3(0.23f, 0.035f, 0.23f), new Vector3(0f, 0.08f, 0f), new Color(0.85f, 0.08f, 0.05f));
-        button.AddComponent<ClinicDeskButton>().Configure(locked, cap.GetComponent<Renderer>());
+        button.AddComponent<PuzzleButton>().Configure(locked, cap.GetComponent<Renderer>());
         var label = new GameObject("Desk release label");
         label.transform.SetParent(button.transform, false);
         label.transform.localPosition = new Vector3(-0.214f, 0.015f, 0f);
@@ -134,7 +134,7 @@ public static class ClinicStepOneSetup
         var lobby = GameObject.Find("Clinic_build.Updated/Lobby_ReceptionGRP").transform;
         var locked = lobby.Find("Lobby_backdoor1").GetComponent<DoorController>();
         var open = lobby.Find("lobby_bakdoor2").GetComponent<DoorController>();
-        var button = Object.FindAnyObjectByType<ClinicDeskButton>();
+        var button = Object.FindAnyObjectByType<PuzzleButton>();
         if (locked == null || !locked.isLocked || locked.isOpen || locked.doorObject != locked.gameObject)
             throw new System.Exception("Clinic entrance must start closed and locked.");
         if (open == null || open.isLocked || !open.isOpen || open.GetComponentsInChildren<Collider>().Any(c => c.enabled))
