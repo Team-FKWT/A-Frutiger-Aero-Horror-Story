@@ -298,13 +298,13 @@ public class movementController : MonoBehaviour
         if (Physics.Raycast(ray, out RaycastHit surface, InteractDistance, ~0, QueryTriggerInteraction.Ignore))
         {
             DoorController door = surface.collider.GetComponentInParent<DoorController>();
-            if (door != null)
+            if (door)
             {
                 door.OnInteract(gameObject);
                 return;
             }
             InteractiveDoor legacyDoor = surface.collider.GetComponentInParent<InteractiveDoor>();
-            if (legacyDoor != null)
+            if (legacyDoor)
             {
                 legacyDoor.OnInteract(gameObject);
                 return;
@@ -318,8 +318,8 @@ public class movementController : MonoBehaviour
             interactableMask))
         {
             // A door behind a wall must not be reached by the pickup-only layer mask.
-            if (hitData.collider.GetComponentInParent<DoorController>() != null ||
-                hitData.collider.GetComponentInParent<InteractiveDoor>() != null) return;
+            if (hitData.collider.GetComponentInParent<DoorController>() ||
+                hitData.collider.GetComponentInParent<InteractiveDoor>()) return;
             Debug.Log("Interacting with: " + hitData.transform.name);
 
             hitData.transform.SendMessage(
