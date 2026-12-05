@@ -32,9 +32,7 @@ public class DoorController : PuzzleActor
         // Set up AudioSource
         audioSource = GetComponent<AudioSource>();
         if (audioSource == null)
-        {
             audioSource = gameObject.AddComponent<AudioSource>();
-        }
         audioSource.playOnAwake = false;
     }
 
