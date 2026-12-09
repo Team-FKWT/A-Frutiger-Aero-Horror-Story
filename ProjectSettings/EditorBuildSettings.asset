@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/S3_Lab.unity
     guid: f912eb19dcdf4df4dadc6bfbdee1aecf
+  - enabled: 1
+    path: Assets/Scenes/S4_Data.unity
+    guid: c09fdce51408b6865924bd6900a96677
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

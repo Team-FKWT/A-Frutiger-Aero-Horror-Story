@@ -45,6 +45,14 @@
                     <ui:Label name="FloorB1Lock" text="" style="font-size: 16px; -unity-font-style: bold; color: rgb(190, 50, 40);" />
                 </ui:VisualElement>
             </ui:VisualElement>
+            <ui:VisualElement name="FloorB2Row" style="flex-direction: row; align-items: center; width: 380px; margin-top: 14px;">
+                <ui:Button name="FloorB2Button" text="B2"
+                           style="width: 76px; height: 76px; font-size: 28px; -unity-font-style: bold; color: rgb(20, 60, 110); background-color: rgb(235, 245, 255); border-top-left-radius: 38px; border-top-right-radius: 38px; border-bottom-left-radius: 38px; border-bottom-right-radius: 38px; border-left-width: 3px; border-right-width: 3px; border-top-width: 3px; border-bottom-width: 3px; border-left-color: rgb(120, 180, 235); border-right-color: rgb(120, 180, 235); border-top-color: rgb(120, 180, 235); border-bottom-color: rgb(120, 180, 235);" />
+                <ui:VisualElement style="margin-left: 18px;">
+                    <ui:Label name="FloorB2Desc" text="Floor B2" style="font-size: 20px; color: rgb(20, 60, 110); white-space: normal; width: 270px;" />
+                    <ui:Label name="FloorB2Lock" text="" style="font-size: 16px; -unity-font-style: bold; color: rgb(190, 50, 40);" />
+                </ui:VisualElement>
+            </ui:VisualElement>
 
             <ui:Label name="StatusText" text="Select a floor."
                       style="margin-top: 22px; width: 400px; font-size: 18px; color: rgb(40, 70, 110); white-space: normal; -unity-text-align: middle-center;" />
