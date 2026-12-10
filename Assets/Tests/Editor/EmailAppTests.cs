@@ -11,6 +11,7 @@ public class EmailAppTests
     private const string AssetFolder = "Assets/UI Toolkit/PuzzleUI/Desktop UI/";
     private GameObject monitor;
     private DesktopUIController desktop;
+    private EmailAppController emailController;
     private VisualElement root;
     private VisualTreeAsset emailAsset;
 
@@ -20,6 +21,7 @@ public class EmailAppTests
         monitor = new GameObject("Test Monitor");
         monitor.AddComponent<PanelRenderer>();
         desktop = monitor.AddComponent<DesktopUIController>();
+        emailController = monitor.AddComponent<EmailAppController>();
         emailAsset = Load("EmailApp.uxml");
         desktop.windowTemplate = Load("DesktopWindowElement.uxml");
         desktop.itemTemplate = Load("DesktopItemElement.uxml");
@@ -27,7 +29,6 @@ public class EmailAppTests
         {
             new DesktopUIController.DesktopItem { itemName = "Email", itemContents = emailAsset }
         };
-        desktop.emails = new List<EmailMessage>();
         root = Load("DesktopUI.uxml").Instantiate();
         ReloadDesktop();
     }
@@ -59,8 +60,8 @@ public class EmailAppTests
             subject = "An urgent update",
             body = "Please read this.\nIt has two lines."
         };
-        desktop.emails.Add(first);
-        desktop.emails.Add(second);
+        emailController.emails.Add(first);
+        emailController.emails.Add(second);
 
         var window = OpenEmail();
         var panel = window.Q<EmailAppPanel>();
@@ -95,8 +96,10 @@ public class EmailAppTests
     [Test]
     public void InspectorSerializedEmailsPopulateTheInbox()
     {
-        var serialized = new SerializedObject(desktop);
+        Assert.That(new SerializedObject(desktop).FindProperty("emails"), Is.Null);
+        var serialized = new SerializedObject(emailController);
         var emails = serialized.FindProperty("emails");
+        Assert.That(emails, Is.Not.Null);
         emails.arraySize = 1;
         var email = emails.GetArrayElementAtIndex(0);
         email.FindPropertyRelative("senderName").stringValue = "Operations";
@@ -117,10 +120,18 @@ public class EmailAppTests
     }
 
     [Test]
+    public void ComputersWithoutEmailControllerHaveNoEmailSettings()
+    {
+        UnityEngine.Object.DestroyImmediate(emailController);
+        Assert.That(monitor.GetComponent<EmailAppController>(), Is.Null);
+        Assert.That(new SerializedObject(desktop).FindProperty("emails"), Is.Null);
+    }
+
+    [Test]
     public void MissingOptionalFieldsDoNotBreakTheInbox()
     {
-        desktop.emails.Add(null);
-        desktop.emails.Add(new EmailMessage { senderAddress = "ops@example.test", subject = "Notice" });
+        emailController.emails.Add(null);
+        emailController.emails.Add(new EmailMessage { senderAddress = "ops@example.test", subject = "Notice" });
 
         var window = OpenEmail();
 
@@ -151,8 +162,8 @@ public class EmailAppTests
             subject = "New message",
             body = "New body\nwith another line."
         };
-        desktop.emails.Add(first);
-        desktop.emails.Add(second);
+        emailController.emails.Add(first);
+        emailController.emails.Add(second);
         var window = OpenEmail();
         Click(InboxRows(window)[1]);
         AssertDetails(window, second);

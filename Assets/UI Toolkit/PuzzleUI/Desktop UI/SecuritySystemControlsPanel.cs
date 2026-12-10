@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UIElements;
 
@@ -6,9 +7,11 @@ public partial class SecuritySystemControlsPanel : VisualElement
 {
     [UxmlAttribute("messenger-contents")] public VisualTreeAsset messengerContents;
     [UxmlAttribute("message-template")] public VisualTreeAsset messageTemplate;
+    public List<PuzzleActor> puzzleActors { get; private set; }
 
-    public void OnOpened(DesktopUIController desktop)
+    public void OnOpened(DesktopUIController desktop, List<PuzzleActor> actors)
     {
+        puzzleActors = actors;
         desktop.SendMessengerMessage(messengerContents, messageTemplate,
             "Don't go anywhere!", "security", "security@mullerin.com",
             "6:04pm", "4/19/2007 at 6:04pm",
@@ -16,8 +19,16 @@ public partial class SecuritySystemControlsPanel : VisualElement
         desktop.SetMessengerAlertStatus(MessageAppController.AlertStatus.Warning);
         this.Q<Button>("LockdownButton").clicked += () => SetSecurityMode(desktop,
             MessageAppController.AlertStatus.Alarm, EndingChoice.RemainIgnorant);
-        this.Q<Button>("UnlockButton").clicked += () => SetSecurityMode(desktop,
-            MessageAppController.AlertStatus.Disabled, EndingChoice.ExposeTheTruth);
+        this.Q<Button>("UnlockButton").clicked += () =>
+        {
+            SetSecurityMode(desktop,
+                MessageAppController.AlertStatus.Disabled, EndingChoice.ExposeTheTruth);
+            // Unlock doors when emergency mode is activated
+            foreach (PuzzleActor actor in puzzleActors)
+            {
+                actor.OnSolve();
+            }
+        };
         if (ProgressionState.Instance != null && ProgressionState.Instance.SelectedEnding.HasValue)
             LockChoices();
     }
@@ -28,12 +39,18 @@ public partial class SecuritySystemControlsPanel : VisualElement
         this.Q<Button>("UnlockButton").SetEnabled(false);
     }
 
+    private void LockOpenPanels()
+    {
+        var window = this.GetFirstAncestorOfType<DesktopWindowElement>();
+        window?.parent?.Query<SecuritySystemControlsPanel>().ForEach(panel => panel.LockChoices());
+    }
+
     private void SetSecurityMode(DesktopUIController desktop, MessageAppController.AlertStatus status, EndingChoice choice)
     {
         var progression = ProgressionState.Instance;
         if (progression != null && progression.SelectedEnding.HasValue)
         {
-            desktop.LockSecurityChoices();
+            LockOpenPanels();
             return;
         }
 
@@ -45,7 +62,7 @@ public partial class SecuritySystemControlsPanel : VisualElement
         }
 
         progression.ChooseEnding(choice);
-        desktop.LockSecurityChoices();
+        LockOpenPanels();
         if (choice == EndingChoice.ExposeTheTruth)
             desktop.SendMessengerMessage(messengerContents, messageTemplate,
                 "Bad move.", "security", "security@mullerin.com",

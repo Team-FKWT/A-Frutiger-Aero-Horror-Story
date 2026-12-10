@@ -15,7 +15,6 @@ public class DesktopUIController : MonoBehaviour
     }
 
     [SerializeField] public List<DesktopItem> items;
-    [SerializeField] public List<EmailMessage> emails = new List<EmailMessage>();
 
     // Templates to instantiate
     [SerializeField] public VisualTreeAsset windowTemplate;
@@ -79,17 +78,14 @@ public class DesktopUIController : MonoBehaviour
         desktopWindow.pickingMode = PickingMode.Ignore;
         desktopContentArea.Add(desktopWindow);
         desktopWindow.Init(title, contents);
+        foreach (var component in GetComponents<MonoBehaviour>())
+        {
+            if (component is IDesktopAppController app && component.isActiveAndEnabled)
+                app.OnWindowOpened(desktopWindow);
+        }
 
         if (contents == messengerContents && messengerContents != null)
             messenger.Bind(desktopWindow, messageTemplate);
-
-        var securityPanel = desktopWindow.Q<SecuritySystemControlsPanel>();
-        if (securityPanel != null)
-            securityPanel.OnOpened(this);
-
-        var emailPanel = desktopWindow.Q<EmailAppPanel>();
-        if (emailPanel != null)
-            emailPanel.Init(emails);
     }
 
     public void SendMessengerMessage(VisualTreeAsset contents, VisualTreeAsset template, string name, string sender,
@@ -113,8 +109,4 @@ public class DesktopUIController : MonoBehaviour
         messenger.SetAlertStatus(status);
     }
 
-    internal void LockSecurityChoices()
-    {
-        desktopContentArea.Query<SecuritySystemControlsPanel>().ForEach(panel => panel.LockChoices());
-    }
 }

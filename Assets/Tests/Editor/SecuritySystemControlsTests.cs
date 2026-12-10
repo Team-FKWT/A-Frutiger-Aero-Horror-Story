@@ -29,6 +29,7 @@ public class SecuritySystemControlsTests
         monitor = new GameObject("Test Monitor");
         monitor.AddComponent<PanelRenderer>();
         desktop = monitor.AddComponent<DesktopUIController>();
+        monitor.AddComponent<SecuritySystemControlsController>();
         messengerAsset = Load("SecureMessenger.uxml");
         securityAsset = Load("SecuritySystemControls.uxml");
         desktop.windowTemplate = Load("DesktopWindowElement.uxml");
@@ -48,6 +49,36 @@ public class SecuritySystemControlsTests
         UnityEngine.Object.DestroyImmediate(monitor);
         UnityEngine.Object.DestroyImmediate(progressionObject);
         SetProgressionInstance(originalProgression);
+    }
+
+    [Test]
+    public void InspectorPuzzleActorIsAvailableToOpenedSecurityPanels()
+    {
+        var actor = monitor.AddComponent<DoorController>();
+        var controller = monitor.GetComponent<SecuritySystemControlsController>();
+        Assert.That(new SerializedObject(desktop).FindProperty("securityPuzzleActor"), Is.Null);
+        var serialized = new SerializedObject(controller);
+        var references = serialized.FindProperty("puzzleActors");
+        Assert.That(references, Is.Not.Null);
+        references.arraySize = 1;
+        references.GetArrayElementAtIndex(0).objectReferenceValue = actor;
+        serialized.ApplyModifiedPropertiesWithoutUndo();
+
+        ClickIcon("Paragon Dashboard");
+        Assert.That(root.Q<SecuritySystemControlsPanel>().puzzleActors, Does.Contain(actor));
+
+        ClickIcon("Paragon Dashboard");
+        foreach (var panel in root.Query<SecuritySystemControlsPanel>().ToList())
+            Assert.That(panel.puzzleActors, Does.Contain(actor));
+    }
+
+    [Test]
+    public void SecurityPanelCanOpenWithoutAnOptionalController()
+    {
+        UnityEngine.Object.DestroyImmediate(monitor.GetComponent<SecuritySystemControlsController>());
+        Assert.That(monitor.GetComponent<SecuritySystemControlsController>(), Is.Null);
+        ClickIcon("Paragon Dashboard");
+        Assert.That(root.Q<SecuritySystemControlsPanel>().puzzleActors, Is.Null);
     }
 
     [Test]

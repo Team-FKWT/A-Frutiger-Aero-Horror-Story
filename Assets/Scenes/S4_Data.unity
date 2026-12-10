@@ -156249,49 +156249,6 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[0].body
-      value: "Heads up: as we discussed before, make sure the special policy applies tonight until 9:20p. Our guy should be in and out quickly. Make sure nobody gives him trouble. \n\n- MP"
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[0].date
-      value: 4/19/2007
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[0].time
-      value: 1:32pm
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[1].body
-      value: 'Hey team,
-
-        Just wanted to update you about the perimeter alarm system fixes. We''re having trouble identifying what was causing some doors to be bypassed, but we should have it fixed now. Please send someone to test the systems after closing - we don''t want our hard work tampered with!
-
-
-        Thanks,
-
-        Poojit'
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[1].date
-      value: 4/19/2007
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[1].time
-      value: 9:41am
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[0].subject
-      value: Security plans for tonight
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[1].subject
-      value: Perimeter monitoring faults
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: items.Array.data[0].itemIcon
       value: 
       objectReference: {fileID: 2800000, guid: cf389985a441f4671a9a331de15881b9, type: 3}
@@ -156316,14 +156273,6 @@ PrefabInstance:
       value: Email
       objectReference: {fileID: 0}
     - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[0].senderName
-      value: Marc Przybyszewski
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[1].senderName
-      value: Poojit Dhawan
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: items.Array.data[0].itemContents
       value: 
       objectReference: {fileID: 9197481963319205126, guid: c2d4c312205093748903e20f7e4e7b32, type: 3}
@@ -156335,14 +156284,6 @@ PrefabInstance:
       propertyPath: items.Array.data[2].itemContents
       value: 
       objectReference: {fileID: 9197481963319205126, guid: a8fc55ac413d4f4e97f67c535a273fe3, type: 3}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[0].senderAddress
-      value: mprzybyszewski@mullerin.com
-      objectReference: {fileID: 0}
-    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
-      propertyPath: emails.Array.data[1].senderAddress
-      value: pdhawan@mullerin.com
-      objectReference: {fileID: 0}
     - target: {fileID: 3072656589644189936, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: m_Name
       value: Monitor
@@ -156398,8 +156339,65 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7660171615114121245, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 699005704}
+    - targetCorrespondingSourceObject: {fileID: 7660171615114121245, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 699005705}
   m_SourcePrefab: {fileID: 100100000, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+--- !u!1 &699005703 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7660171615114121245, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+  m_PrefabInstance: {fileID: 699005702}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &699005704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699005703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19a1b95d57fb4820800b3390d5ed1c0c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EmailAppController
+  emails:
+  - senderName: Marc Przybyszewski
+    senderAddress: mprzybyszewski@mullerin.com
+    date: 4/19/2007
+    time: 1:32pm
+    subject: Security plans for tonight
+    body: "Heads up: as we discussed before, make sure the special policy applies tonight until 9:20p. Our guy should be in and out quickly. Make sure nobody gives him trouble. \n\n- MP"
+  - senderName: Poojit Dhawan
+    senderAddress: pdhawan@mullerin.com
+    date: 4/19/2007
+    time: 9:41am
+    subject: Perimeter monitoring faults
+    body: 'Hey team,
+
+      Just wanted to update you about the perimeter alarm system fixes. We''re having trouble identifying what was causing some doors to be bypassed, but we should have it fixed now. Please send someone to test the systems after closing - we don''t want our hard work tampered with!
+
+
+      Thanks,
+
+      Poojit'
+--- !u!114 &699005705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699005703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c862ecb707994a94a15dbf880f7b2c85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SecuritySystemControlsController
+  puzzleActors:
+  - {fileID: 1233970807}
 --- !u!1 &699790351
 GameObject:
   m_ObjectHideFlags: 0
@@ -279261,6 +279259,17 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1233721381}
   m_Mesh: {fileID: -3434801037049707860, guid: 2f447155b4992de4bb38799c5eadb836, type: 3}
+--- !u!114 &1233970807 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4898498714386942539, guid: 9169ea26cda454b46bcc6623c2553d45, type: 3}
+  m_PrefabInstance: {fileID: 1369750731}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f832d303b29f49bbbf21d3acc33948f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
 --- !u!1 &1233985638
 GameObject:
   m_ObjectHideFlags: 0
