@@ -2,17 +2,10 @@ using UnityEngine;
 
 public class InteractiveDoor : MonoBehaviour
 {
-    private bool isPlayerNearby = false;
     private bool isDoorOpen = false;
     
     private MeshRenderer[] doorVisuals;
     private Collider[] allColliders;
-    private Transform playerTransform;
-
-    [Header("Interaction Settings")]
-    [Tooltip("How close the player must be to open the door.")]
-    public float interactionDistance = 3.0f;
-    public KeyCode interactKey = KeyCode.E;
 
     [Header("Audio Settings")]
     [Tooltip("Drag your door opening sound clip here.")]
@@ -25,6 +18,12 @@ public class InteractiveDoor : MonoBehaviour
 
     void Start()
     {
+        // Puzzle-controlled doors use the player's aimed interaction and lock state.
+        if (GetComponent<DoorController>() != null)
+        {
+            enabled = false;
+            return;
+        }
         // Set up AudioSource
         audioSource = GetComponent<AudioSource>();
         if (audioSource == null)
@@ -46,30 +45,13 @@ public class InteractiveDoor : MonoBehaviour
             allColliders = new Collider[] { newCol };
         }
 
-        // Cache the player once at Start for better performance
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-        if (player != null)
-        {
-            playerTransform = player.transform;
-        }
-        else
-        {
-            Debug.LogWarning("InteractiveDoor: No object with the 'Player' tag was found in the scene!");
-        }
     }
 
-    void Update()
+    // Uses the same centre-screen E raycast as pickups; no nearby-door polling.
+    public void OnInteract(object playerReference)
     {
-        if (playerTransform == null) return;
-
-        // Check distance between player and door
-        float distance = Vector3.Distance(transform.position, playerTransform.position);
-        isPlayerNearby = (distance <= interactionDistance);
-
-        if (isPlayerNearby && Input.GetKeyDown(interactKey))
-        {
-            ToggleDoor();
-        }
+        if (!enabled || GetComponent<DoorController>() != null) return;
+        ToggleDoor();
     }
 
     void ToggleDoor()

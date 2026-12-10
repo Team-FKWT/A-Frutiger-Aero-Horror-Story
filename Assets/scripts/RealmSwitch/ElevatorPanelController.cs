@@ -6,25 +6,36 @@ using UnityEngine.UIElements;
 /// Set Current Floor for the scene it's in. Each floor button can have a SegmentExit:
 /// that floor shows as locked until the exit's required puzzles are solved, and once
 /// unlocked it takes the player there. A floor with no exit just shows a message.
+/// Untick a floor's Show box to hide its button on this elevator (B2 is hidden by
+/// default, so only the hidden lab elevator shows it).
 /// The labels refresh whenever the panel opens and whenever a puzzle is solved.
 /// Put this on the object with the PanelRenderer.
 public class ElevatorPanelController : MonoBehaviour
 {
-    public enum Floor { One, Two, B1 }
+    // New floors go at the end so existing elevators keep their saved Current Floor.
+    public enum Floor { One, Two, B1, B2 }
 
     [Header("This elevator")]
     [Tooltip("The floor this scene is on. Its button shows as 'you are here'.")]
     [SerializeField] private Floor currentFloor = Floor.Two;
 
+    [Header("Floors shown on this elevator")]
+    [SerializeField] private bool showFloor1 = true;
+    [SerializeField] private bool showFloor2 = true;
+    [SerializeField] private bool showFloorB1 = true;
+    [SerializeField] private bool showFloorB2 = false;
+
     [Header("Exits (leave empty for floors you can't go to from here)")]
     [SerializeField] private SegmentExit floor1Exit;
     [SerializeField] private SegmentExit floor2Exit;
     [SerializeField] private SegmentExit floorB1Exit;
+    [SerializeField] private SegmentExit floorB2Exit;
 
     [Header("Floors that are always locked from here (no exit, shown as LOCKED)")]
     [SerializeField] private bool floor1AlwaysLocked;
     [SerializeField] private bool floor2AlwaysLocked;
     [SerializeField] private bool floorB1AlwaysLocked;
+    [SerializeField] private bool floorB2AlwaysLocked;
 
     [Header("Links")]
     [Tooltip("The InteractiveViewController on the elevator. The X button closes the panel.")]
@@ -34,6 +45,7 @@ public class ElevatorPanelController : MonoBehaviour
     [SerializeField] private string floor1Name = "Sleep Clinic and Reception";
     [SerializeField] private string floor2Name = "Offices";
     [SerializeField] private string floorB1Name = "Research Laboratory";
+    [SerializeField] private string floorB2Name = "Data Center";
 
     [Header("Text")]
     [SerializeField] private string lockedLabel = "LOCKED: Authorized personnel only";
@@ -41,19 +53,22 @@ public class ElevatorPanelController : MonoBehaviour
     [SerializeField, TextArea] private string noExitMessage = "No reason to go back there now.";
     [SerializeField, TextArea] private string currentFloorMessage = "You're already on this floor.";
 
+    private const int FloorCount = 4;
+
     private PanelRenderer panel;
     private bool wasShowing;
     private bool subscribed;
 
-    private readonly Button[] buttons = new Button[3];
-    private readonly Label[] descs = new Label[3];
-    private readonly Label[] locks = new Label[3];
+    private readonly Button[] buttons = new Button[FloorCount];
+    private readonly Label[] descs = new Label[FloorCount];
+    private readonly Label[] locks = new Label[FloorCount];
+    private readonly VisualElement[] rows = new VisualElement[FloorCount];
     private Button closeButton;
     private Label floorDisplay;
     private Label statusText;
 
-    private static readonly string[] Keys = { "1", "2", "B1" };
-    private static readonly int[] Heights = { 1, 2, -1 }; // for "going up" vs "going down"
+    private static readonly string[] Keys = { "1", "2", "B1", "B2" };
+    private static readonly int[] Heights = { 1, 2, -1, -2 }; // for "going up" vs "going down"
     private static readonly Color Normal = new Color(0.16f, 0.27f, 0.43f);
     private static readonly Color Bad = new Color(0.75f, 0.2f, 0.15f);
     private static readonly Color Good = new Color(0.1f, 0.5f, 0.25f);
@@ -93,24 +108,38 @@ public class ElevatorPanelController : MonoBehaviour
 
     private void OnPuzzleSolved(string puzzleId) => Refresh();
 
-    private SegmentExit ExitFor(int i) => i == 0 ? floor1Exit : i == 1 ? floor2Exit : floorB1Exit;
+    private SegmentExit ExitFor(int i) =>
+        i == 0 ? floor1Exit : i == 1 ? floor2Exit : i == 2 ? floorB1Exit : floorB2Exit;
 
-    private bool AlwaysLocked(int i) => i == 0 ? floor1AlwaysLocked : i == 1 ? floor2AlwaysLocked : floorB1AlwaysLocked;
+    private bool AlwaysLocked(int i) =>
+        i == 0 ? floor1AlwaysLocked : i == 1 ? floor2AlwaysLocked : i == 2 ? floorB1AlwaysLocked : floorB2AlwaysLocked;
 
-    private string NameFor(int i) => i == 0 ? floor1Name : i == 1 ? floor2Name : floorB1Name;
+    private bool Shown(int i) =>
+        i == 0 ? showFloor1 : i == 1 ? showFloor2 : i == 2 ? showFloorB1 : showFloorB2;
+
+    private string NameFor(int i) =>
+        i == 0 ? floor1Name : i == 1 ? floor2Name : i == 2 ? floorB1Name : floorB2Name;
 
     private void OnUIReload(PanelRenderer panelRenderer, VisualElement root, int version)
     {
         string missing = "";
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < FloorCount; i++)
         {
             int index = i; // copy for the button action below
+            rows[i] = root.Q<VisualElement>($"Floor{Keys[i]}Row");
             buttons[i] = root.Q<Button>($"Floor{Keys[i]}Button");
             descs[i] = root.Q<Label>($"Floor{Keys[i]}Desc");
             locks[i] = root.Q<Label>($"Floor{Keys[i]}Lock");
-            if (buttons[i] == null || descs[i] == null || locks[i] == null) { missing += $" Floor{Keys[i]}"; continue; }
+            if (buttons[i] == null || descs[i] == null || locks[i] == null)
+            {
+                missing += $" Floor{Keys[i]}";
+                buttons[i] = null;
+                continue;
+            }
             // Assigning a new Clickable replaces any old action, so reloads never double up.
             buttons[i].clickable = new Clickable(() => OnFloorPressed(index));
+            // Hide floors this elevator doesn't serve.
+            if (rows[i] != null) rows[i].style.display = Shown(i) ? DisplayStyle.Flex : DisplayStyle.None;
         }
         closeButton = root.Q<Button>("CloseButton");
         floorDisplay = root.Q<Label>("FloorDisplayText");
@@ -121,7 +150,7 @@ public class ElevatorPanelController : MonoBehaviour
         if (missing.Length > 0)
         {
             Debug.LogError("ElevatorPanelController: ElevatorUI.uxml is missing:" + missing, this);
-            return;
+            if (closeButton == null || floorDisplay == null || statusText == null) return;
         }
         closeButton.clickable = new Clickable(Close);
         Refresh();
@@ -131,9 +160,10 @@ public class ElevatorPanelController : MonoBehaviour
     {
         if (statusText == null) return;
         floorDisplay.text = Keys[(int)currentFloor];
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < FloorCount; i++)
         {
             if (buttons[i] == null) continue;
+            if (rows[i] != null) rows[i].style.display = Shown(i) ? DisplayStyle.Flex : DisplayStyle.None;
             bool here = i == (int)currentFloor;
             descs[i].text = NameFor(i) + (here ? " (you are here)" : "");
             descs[i].style.unityFontStyleAndWeight = here ? FontStyle.Bold : FontStyle.Normal;

@@ -34,6 +34,9 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/S3_Lab.unity
     m_guid: f912eb19dcdf4df4dadc6bfbdee1aecf
+  - m_enabled: 1
+    m_path: Assets/Scenes/S4_Data.unity
+    m_guid: c09fdce51408b6865924bd6900a96677
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

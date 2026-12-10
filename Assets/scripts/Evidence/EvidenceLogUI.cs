@@ -62,6 +62,19 @@ public class EvidenceLogUI : MonoBehaviour
         isOpen = true;
     }
 
+    public void OpenEntry(EvidenceEntry entry)
+    {
+        if (log == null || entry == null) return;
+        for (int i = 0; i < log.Entries.Count; i++)
+        {
+            if (log.Entries[i].Id != entry.Id) continue;
+            selectedEntry = i;
+            documentScroll = Vector2.zero;
+            Open();
+            return;
+        }
+    }
+
     public void Close()
     {
         if (!isOpen) return;
