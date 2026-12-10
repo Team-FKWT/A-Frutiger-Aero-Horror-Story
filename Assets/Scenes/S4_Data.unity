@@ -10578,7 +10578,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &47019086
 Transform:
   m_ObjectHideFlags: 0
@@ -33630,7 +33630,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &148352695
 Transform:
   m_ObjectHideFlags: 0
@@ -156264,10 +156264,14 @@ PrefabInstance:
     - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: items.Array.data[0].itemContents
       value: 
-      objectReference: {fileID: 9197481963319205126, guid: 46a792462d77c457db62c51bfb8423b8, type: 3}
+      objectReference: {fileID: 9197481963319205126, guid: c2d4c312205093748903e20f7e4e7b32, type: 3}
     - target: {fileID: 3072656589644189936, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: m_Name
       value: Monitor
+      objectReference: {fileID: 0}
+    - target: {fileID: 3668930220417576483, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8000844417036282604, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: m_LocalPosition.x

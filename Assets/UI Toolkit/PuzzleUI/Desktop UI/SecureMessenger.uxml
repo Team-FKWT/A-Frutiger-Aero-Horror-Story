@@ -1,11 +1,11 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <ui:Template name="SM_Message" src="project://database/Assets/UI%20Toolkit/PuzzleUI/Desktop%20UI/SM_Message.uxml?fileID=9197481963319205126&amp;guid=8a88aecad722a4212b855d1cb8f34ed2&amp;type=3#SM_Message"/>
+    <ui:Template name="SM_Message" src="project://database/Assets/UI%20Toolkit/PuzzleUI/Desktop%20UI/SM_Message.uxml?fileID=9197481963319205126&amp;guid=e59acfc15a509b742994570ae8caeb34&amp;type=3#SM_Message"/>
     <ui:VisualElement name="StatusBar" style="flex-grow: 0; height: 12.5%; border-left-color: rgb(91, 91, 91); border-right-color: rgb(91, 91, 91); border-top-color: rgb(91, 91, 91); border-bottom-color: rgb(91, 91, 91); background-color: rgb(142, 142, 142); border-top-width: 2px;">
-        <ui:Label text="STATUS: No Alert" style="align-items: center; align-self: center; height: 100%; width: 100%; -unity-text-align: middle-center; margin-left: 0; margin-top: 0; margin-bottom: 0; margin-right: 0; padding-left: 2px; font-size: 36px; -unity-font-style: bold; border-bottom-width: 2px; border-left-color: rgb(91, 91, 91); border-right-color: rgb(91, 91, 91); border-top-color: rgb(91, 91, 91); border-bottom-color: rgb(91, 91, 91);"/>
+        <ui:Label text="STATUS: No Alert" name="AlertBar" style="align-items: center; align-self: center; height: 100%; width: 100%; -unity-text-align: middle-center; margin-left: 0; margin-top: 0; margin-bottom: 0; margin-right: 0; padding-left: 2px; font-size: 36px; -unity-font-style: bold; border-bottom-width: 2px; border-left-color: rgb(91, 91, 91); border-right-color: rgb(91, 91, 91); border-top-color: rgb(91, 91, 91); border-bottom-color: rgb(91, 91, 91); background-color: rgb(142, 142, 142);"/>
     </ui:VisualElement>
     <ui:VisualElement name="Messenger" style="flex-grow: 1; background-color: rgb(180, 180, 180); flex-direction: row;">
         <ui:VisualElement name="Messages" style="flex-grow: 0; border-right-width: 2px; border-right-color: rgb(91, 91, 91); background-size: 100% 100%; width: 30%;">
-            <ui:Instance template="SM_Message" name="SM_Message" style="height: 18%;"/>
+            <ui:Instance template="SM_Message" name="TemplateContainer"/>
         </ui:VisualElement>
         <ui:VisualElement name="MessageBody" style="flex-grow: 1; background-color: rgb(207, 207, 207); padding-left: 8px; padding-top: 6px; padding-right: 8px; padding-bottom: 6px;">
             <ui:Label text="ALERT&lt;LAB_ELEVATOR&gt;" name="MessageBodyHeader" style="padding-left: 4px; padding-top: 0; padding-right: 0; padding-bottom: 0; -unity-font-style: bold; margin-left: 0; margin-top: 8px; margin-right: 0; margin-bottom: 4px; font-size: 32px; height: 10%;"/>
@@ -16,7 +16,7 @@
     </ui:VisualElement>
     <ui:VisualElement name="UserInfo" style="flex-grow: 0; height: 7.5%; background-color: rgb(142, 142, 142); border-top-width: 2px; border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(91, 91, 91); border-bottom-color: rgb(0, 0, 0); flex-direction: row; justify-content: space-between;">
         <ui:VisualElement style="flex-grow: 0; flex-direction: row; justify-content: flex-start; width: 20%;">
-            <ui:Image style="height: 100%; background-image: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=-6090568113533005507&amp;guid=575612f6434ba4b71b1eb0528f6a9b63&amp;type=3#check&quot;); -unity-background-scale-mode: scale-and-crop; background-position-x: left 0; background-position-y: center; background-size: auto 100%; -unity-background-image-tint-color: rgb(14, 200, 0); flex-shrink: 0; width: 25%;"/>
+            <ui:Image style="height: 100%; background-image: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=-6090568113533005507&amp;guid=575612f6434ba4b71b1eb0528f6a9b63&amp;type=3#check&quot;); -unity-background-scale-mode: scale-and-crop; background-position-x: left 0; background-position-y: center; background-size: auto 100%; -unity-background-image-tint-color: rgb(14, 200, 0); flex-shrink: 1; width: 20%; flex-grow: 0; align-items: flex-start; align-self: flex-start; flex-direction: row;"/>
             <ui:Label text="Connected"/>
         </ui:VisualElement>
         <ui:Label text="sm.internal.mullerin.com"/>

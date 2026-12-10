@@ -1,9 +1,11 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <ui:VisualElement name="Message" style="flex-grow: 0; background-size: 100% 100%; height: 100%; border-bottom-width: 1px; border-bottom-color: rgb(92, 92, 92); padding-left: 6px; padding-top: 4px; padding-bottom: 4px; padding-right: 6px; width: 100%; background-color: rgb(207, 207, 207); justify-content: space-between; align-content: center;">
-        <ui:Label text="ALERT&lt;LAB_ELEVATOR&gt;" name="MessageName" style="flex-shrink: 1; -unity-font-style: bold; margin-left: 0; padding-top: 0; padding-left: 0; padding-bottom: 0; padding-right: 0; font-size: 22px;"/>
-        <ui:VisualElement style="flex-grow: 1; flex-direction: row; justify-content: space-between;">
-            <ui:Label text="autoalert" name="MessageHint" style="flex-shrink: 1; -unity-text-align: middle-left; margin-left: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; padding-right: 0; font-size: 18px;"/>
-            <ui:Label text="6:03pm" name="MessageTime" style="flex-shrink: 1; -unity-text-align: middle-right; margin-right: 0; padding-right: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; font-size: 18px;"/>
-        </ui:VisualElement>
-    </ui:VisualElement>
+    <MessageElement>
+        <ui:Button text="" name="Message" style="flex-direction: column; align-self: flex-start; width: 100%; height: 100%; padding-left: 8px; padding-top: 4px; margin-top: 0; padding-right: 8px; padding-bottom: 4px; margin-bottom: 0; margin-left: 0; margin-right: 0; -unity-text-align: middle-left;">
+            <ui:Label text="ALERT&lt;LAB_ELEVATOR&gt;" name="MessageName" style="flex-shrink: 1; -unity-font-style: bold; margin-left: 0; padding-top: 0; padding-left: 0; padding-bottom: 0; padding-right: 0; font-size: 22px;"/>
+            <ui:VisualElement style="flex-grow: 1; flex-direction: row; justify-content: space-between;">
+                <ui:Label text="autoalert" name="MessageHint" style="flex-shrink: 1; -unity-text-align: middle-left; margin-left: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; padding-right: 0; font-size: 18px;"/>
+                <ui:Label text="6:03pm" name="MessageTime" style="flex-shrink: 1; -unity-text-align: middle-right; margin-right: 0; padding-right: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; font-size: 18px;"/>
+            </ui:VisualElement>
+        </ui:Button>
+    </MessageElement>
 </ui:UXML>
