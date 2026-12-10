@@ -30,6 +30,7 @@ public class ProgressionState : MonoBehaviour
     [SerializeField] private SwitchPoint activeSwitchPoint;
     [SerializeField] private bool endingStarted;
     [SerializeField] private int pills;
+    private int endingChoiceVersion;
 
     /// Fired after the realm changes. Argument is the new realm.
     public event Action<Realm> RealmChanged;
@@ -50,6 +51,8 @@ public class ProgressionState : MonoBehaviour
     public int CurrentSegment => currentSegment;
     /// True once the ending has begun.
     public bool HasEndingStarted => endingStarted;
+    /// The player's selected ending, or null until they make a choice.
+    public EndingChoice? SelectedEnding { get; private set; }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetStatics() => Instance = null;
@@ -104,15 +107,20 @@ public class ProgressionState : MonoBehaviour
     {
         if (endingStarted) return;
         endingStarted = true;
+        int choiceVersion = endingChoiceVersion;
         EndingStarted?.Invoke();
+        if (choiceVersion == endingChoiceVersion && SelectedEnding.HasValue)
+            EndingChosen?.Invoke(SelectedEnding.Value);
     }
 
-    /// Records the player's final choice and fires EndingChosen. Called by the ending screen.
+    /// Records the player's first final choice. Fires EndingChosen once the ending has started.
     /// <param name="choice">The ending the player picked.</param>
     public void ChooseEnding(EndingChoice choice)
     {
-        if (!endingStarted) return;
-        EndingChosen?.Invoke(choice);
+        if (SelectedEnding.HasValue) return;
+        SelectedEnding = choice;
+        endingChoiceVersion++;
+        if (endingStarted) EndingChosen?.Invoke(choice);
     }
 
     // ---------- Pills ----------

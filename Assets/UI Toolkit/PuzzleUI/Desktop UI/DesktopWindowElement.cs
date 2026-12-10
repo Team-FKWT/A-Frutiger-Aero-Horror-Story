@@ -25,7 +25,7 @@ public partial class DesktopWindowElement: VisualElement
         // Close button functionality
         closeButton.clicked += () =>
         {
-            this.Clear();
+            RemoveFromHierarchy();
         };
     }
 }

@@ -1,5 +1,5 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <ui:VisualElement style="flex-grow: 1; background-color: rgb(207, 207, 207);">
+    <SecuritySystemControlsPanel messenger-contents="project://database/Assets/UI%20Toolkit/PuzzleUI/Desktop%20UI/SecureMessenger.uxml?fileID=9197481963319205126&amp;guid=c2d4c312205093748903e20f7e4e7b32&amp;type=3#SecureMessenger" message-template="project://database/Assets/UI%20Toolkit/PuzzleUI/Desktop%20UI/SM_Message.uxml?fileID=9197481963319205126&amp;guid=e59acfc15a509b742994570ae8caeb34&amp;type=3#SM_Message" style="flex-grow: 1; background-color: rgb(207, 207, 207);">
         <ui:VisualElement style="flex-grow: 0; flex-direction: row; align-self: auto; align-items: flex-end; height: 20%;">
             <ui:Label text="Paragon Security" name="Label" style="padding-left: 12px; font-size: 48px; -unity-font-style: bold;"/>
             <ui:Label text="Perimeter Controls" style="font-size: 32px; padding-left: 10px; padding-bottom: 8px;"/>
@@ -16,5 +16,5 @@
                 <ui:Button text="EMERGENCY UNLOCK" name="UnlockButton" style="margin-left: 10%; margin-right: 10%; height: 20%; margin-bottom: 5%; font-size: 36px;"/>
             </ui:VisualElement>
         </ui:VisualElement>
-    </ui:VisualElement>
+    </SecuritySystemControlsPanel>
 </ui:UXML>

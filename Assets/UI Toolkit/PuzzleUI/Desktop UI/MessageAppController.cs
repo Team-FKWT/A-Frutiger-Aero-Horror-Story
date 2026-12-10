@@ -1,14 +1,26 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-public class MessageAppController : MonoBehaviour
+public class MessageAppController
 {
-    // Fields in 
-    [SerializeField] private VisualElement messageBody;
-    [SerializeField] private VisualElement messageList;
-    [SerializeField] private Label alertBar;
-
+    private VisualElement messageBody;
+    private VisualElement messageList;
+    private Label alertBar;
+    private VisualElement boundWindow;
     private VisualTreeAsset messageTemplate;
+    private readonly List<Message> messages = new List<Message>();
+    private AlertStatus? alertStatus;
+
+    private class Message
+    {
+        public string name;
+        public string sender;
+        public string senderAddr;
+        public string time;
+        public string date;
+        public string body;
+    }
     
     
     public enum AlertStatus
@@ -19,28 +31,30 @@ public class MessageAppController : MonoBehaviour
         Disabled
     }
     
-    void Awake()
+    public void Bind(VisualElement window, VisualTreeAsset template)
     {
-        GetComponent<PanelRenderer>().RegisterUIReloadCallback(OnUIReload);
-        // TODO remove
-        // SendMessage("ALERT<Floor_2>", "autoalert", "autoalert@internal.mullerin.com", "5:12pm", "4/19/2007 at 5:12pm", "================\n  AUTOMATED ALERT\n================\n\nDETECTED MOTION IN Floor_2 DURING ALERTING PERIOD\n\nThis message was sent as part of your alert parameters. No further action is required. ");
-    }
+        if (boundWindow == window)
+            return;
 
-    void OnDestroy()
-    {
-        GetComponent<PanelRenderer>().UnregisterUIReloadCallback(OnUIReload);
-    }
-
-    private void OnUIReload(PanelRenderer panelRenderer, VisualElement root, int version)
-    {
-        // Locate base elements for message list and body contents
-        messageBody= root.Q<VisualElement>("MessageBody");
-        messageList = root.Q<Label>("Messages");
-        alertBar = root.Q<Label>("AlertBar");
+        boundWindow = window;
+        messageTemplate = template;
+        messageBody = window.Q<VisualElement>("MessageBody");
+        messageList = window.Q<VisualElement>("Messages");
+        alertBar = window.Q<Label>("AlertBar");
+        foreach (var message in messages)
+            AddMessageElement(message);
+        if (messages.Count > 0)
+            ShowMessage(messages[messages.Count - 1]);
+        if (alertStatus.HasValue)
+            SetAlertStatus(alertStatus.Value);
     }
 
     public void SetAlertStatus(AlertStatus status)
     {
+        alertStatus = status;
+        if (alertBar == null)
+            return;
+
         switch (status)
         {
             case AlertStatus.Alarm:
@@ -52,7 +66,7 @@ public class MessageAppController : MonoBehaviour
                 alertBar.text = "STATUS: Warning";
                 break;
             case AlertStatus.Clear:
-                alertBar.style.backgroundColor = new Color(142, 142, 142);
+                alertBar.style.backgroundColor = new Color(142f / 255, 142f / 255, 142f / 255);
                 alertBar.text = "STATUS: No Alert";
                 break;
             case AlertStatus.Disabled:
@@ -64,9 +78,28 @@ public class MessageAppController : MonoBehaviour
 
     public void SendMessage(string name, string sender, string senderAddr, string time, string date, string body)
     {
+        var message = new Message { name = name, sender = sender, senderAddr = senderAddr, time = time, date = date, body = body };
+        messages.Add(message);
+        if (messageList == null)
+            return;
+
+        AddMessageElement(message);
+        ShowMessage(message);
+    }
+
+    private void AddMessageElement(Message message)
+    {
         var msgContainer = messageTemplate.Instantiate();
         var messageElement = msgContainer.Q<MessageElement>();
         messageList.Add(messageElement);
-        messageElement.Init(name, sender, senderAddr, time, date, body, messageBody);
+        messageElement.Init(message.name, message.sender, message.senderAddr, message.time, message.date, message.body, messageBody);
+    }
+
+    private void ShowMessage(Message message)
+    {
+        messageBody.Q<Label>("MessageBodyHeader").text = message.name;
+        messageBody.Q<Label>("MessageBodyTime").text = message.date;
+        messageBody.Q<Label>("MessageBodySender").text = message.senderAddr;
+        messageBody.Q<Label>("MessageBodyText").text = message.body;
     }
 }

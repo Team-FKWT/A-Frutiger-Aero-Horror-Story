@@ -23,6 +23,9 @@ public class DesktopUIController : MonoBehaviour
     // References to desktop UI elements
     private VisualElement desktopContentArea;
     private VisualElement iconArea;
+    private readonly MessageAppController messenger = new MessageAppController();
+    private VisualTreeAsset messengerContents;
+    private VisualTreeAsset messageTemplate;
     
     void Awake()
     {
@@ -46,7 +49,67 @@ public class DesktopUIController : MonoBehaviour
             var itemContainer = itemTemplate.Instantiate();
             var desktopItem = itemContainer.Q<DesktopItemElement>();
             iconArea.Add(desktopItem);
-            desktopItem.Init(item.itemIcon, item.itemName, item.itemContents, desktopContentArea, windowTemplate);
+            desktopItem.Init(item.itemIcon, item.itemName, item.itemContents, OpenWindow);
         }
+    }
+
+    private void OpenWindow(string title, VisualTreeAsset contents)
+    {
+        if (contents == messengerContents && messengerContents != null)
+        {
+            foreach (var child in desktopContentArea.Children())
+            {
+                if (child is DesktopWindowElement existingWindow && existingWindow.windowContents == contents)
+                {
+                    existingWindow.BringToFront();
+                    messenger.Bind(existingWindow, messageTemplate);
+                    return;
+                }
+            }
+        }
+
+        var windowContainer = windowTemplate.Instantiate();
+        var desktopWindow = windowContainer.Q<DesktopWindowElement>();
+        desktopWindow.style.position = Position.Absolute;
+        desktopWindow.style.left = 0;
+        desktopWindow.style.top = 0;
+        desktopWindow.style.right = 0;
+        desktopWindow.style.bottom = 0;
+        desktopWindow.pickingMode = PickingMode.Ignore;
+        desktopContentArea.Add(desktopWindow);
+        desktopWindow.Init(title, contents);
+
+        if (contents == messengerContents && messengerContents != null)
+            messenger.Bind(desktopWindow, messageTemplate);
+
+        var securityPanel = desktopWindow.Q<SecuritySystemControlsPanel>();
+        if (securityPanel != null)
+            securityPanel.OnOpened(this);
+    }
+
+    public void SendMessengerMessage(VisualTreeAsset contents, VisualTreeAsset template, string name, string sender,
+        string senderAddr, string time, string date, string body)
+    {
+        if (contents == null || template == null)
+        {
+            Debug.LogError("Security controls require a messenger and message template.", this);
+            return;
+        }
+
+        messengerContents = contents;
+        messageTemplate = template;
+        var messengerItem = items.Find(item => item.itemContents == contents);
+        OpenWindow(messengerItem != null ? messengerItem.itemName : "Secure Messages", contents);
+        messenger.SendMessage(name, sender, senderAddr, time, date, body);
+    }
+
+    public void SetMessengerAlertStatus(MessageAppController.AlertStatus status)
+    {
+        messenger.SetAlertStatus(status);
+    }
+
+    internal void LockSecurityChoices()
+    {
+        desktopContentArea.Query<SecuritySystemControlsPanel>().ForEach(panel => panel.LockChoices());
     }
 }
