@@ -4,7 +4,7 @@ using UnityEngine;
 /// Step 1: the reception desk release unlocks the clinic entrance.
 public class PuzzleButton : MonoBehaviour
 {
-    public const string PuzzleId = "";
+    public const string PuzzleId = "S1_DeskButton";
     [SerializeField] private List<PuzzleActor> targets;
     [SerializeField] private Renderer indicator;
     [SerializeField] private string AlreadySolvedMessage = "";

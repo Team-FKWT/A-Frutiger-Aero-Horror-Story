@@ -295,7 +295,8 @@ public class movementController : MonoBehaviour
 
         // Imported doors can have their collider on a child or on the Default layer.
         // Only the first solid surface under the crosshair can be a door target.
-        if (Physics.Raycast(ray, out RaycastHit surface, InteractDistance, ~0, QueryTriggerInteraction.Ignore))
+        bool hitSurface = Physics.Raycast(ray, out RaycastHit surface, InteractDistance, ~0, QueryTriggerInteraction.Ignore);
+        if (hitSurface)
         {
             DoorController door = surface.collider.GetComponentInParent<DoorController>();
             if (door)
@@ -317,9 +318,18 @@ public class movementController : MonoBehaviour
             InteractDistance,
             interactableMask))
         {
-            // A door behind a wall must not be reached by the pickup-only layer mask.
-            if (hitData.collider.GetComponentInParent<DoorController>() ||
-                hitData.collider.GetComponentInParent<InteractiveDoor>()) return;
+            // Some doors (like the S2 office doors) use a separate trigger on the
+            // Interactable layer whose doorObject points at a model elsewhere.
+            // Those still open here, unless a solid wall sits in front of the trigger.
+            DoorController triggerDoor = hitData.collider.GetComponentInParent<DoorController>();
+            if (triggerDoor)
+            {
+                if (!IsBlockedBySurface(hitSurface, surface, hitData, triggerDoor))
+                    triggerDoor.OnInteract(gameObject);
+                return;
+            }
+            // Legacy doors are only opened through the solid-surface check above.
+            if (hitData.collider.GetComponentInParent<InteractiveDoor>()) return;
             Debug.Log("Interacting with: " + hitData.transform.name);
 
             hitData.transform.SendMessage(
@@ -328,5 +338,18 @@ public class movementController : MonoBehaviour
                 SendMessageOptions.DontRequireReceiver
             );
         }
+    }
+
+    // True when something solid (that isn't part of the door itself) is clearly
+    // in front of a door's interact trigger, such as a wall between player and door.
+    bool IsBlockedBySurface(bool hitSurface, RaycastHit surface, RaycastHit trigger, DoorController door)
+    {
+        if (!hitSurface) return false;
+        // The door's own model (or a piece of it) counts as part of the door.
+        if (door.doorObject != null && surface.collider.transform.IsChildOf(door.doorObject.transform))
+            return false;
+        // Triggers usually sit inside the door panel, so allow a little overlap.
+        const float doorThickness = 0.25f;
+        return surface.distance + doorThickness < trigger.distance;
     }
 }
