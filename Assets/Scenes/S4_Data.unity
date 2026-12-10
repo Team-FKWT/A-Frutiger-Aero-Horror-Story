@@ -156246,7 +156246,50 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: items.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.size
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[0].body
+      value: "Heads up: as we discussed before, make sure the special policy applies tonight until 9:20p. Our guy should be in and out quickly. Make sure nobody gives him trouble. \n\n- MP"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[0].date
+      value: 4/19/2007
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[0].time
+      value: 1:32pm
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[1].body
+      value: 'Hey team,
+
+        Just wanted to update you about the perimeter alarm system fixes. We''re having trouble identifying what was causing some doors to be bypassed, but we should have it fixed now. Please send someone to test the systems after closing - we don''t want our hard work tampered with!
+
+
+        Thanks,
+
+        Poojit'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[1].date
+      value: 4/19/2007
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[1].time
+      value: 9:41am
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[0].subject
+      value: Security plans for tonight
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[1].subject
+      value: Perimeter monitoring faults
       objectReference: {fileID: 0}
     - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: items.Array.data[0].itemIcon
@@ -156265,6 +156308,22 @@ PrefabInstance:
       value: Paragon Dashboard
       objectReference: {fileID: 0}
     - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: items.Array.data[2].itemIcon
+      value: 
+      objectReference: {fileID: 2800000, guid: cf389985a441f4671a9a331de15881b9, type: 3}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: items.Array.data[2].itemName
+      value: Email
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[0].senderName
+      value: Marc Przybyszewski
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[1].senderName
+      value: Poojit Dhawan
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: items.Array.data[0].itemContents
       value: 
       objectReference: {fileID: 9197481963319205126, guid: c2d4c312205093748903e20f7e4e7b32, type: 3}
@@ -156272,6 +156331,18 @@ PrefabInstance:
       propertyPath: items.Array.data[1].itemContents
       value: 
       objectReference: {fileID: 9197481963319205126, guid: 7734268425de042e8bad0cab0013b3e9, type: 3}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: items.Array.data[2].itemContents
+      value: 
+      objectReference: {fileID: 9197481963319205126, guid: a8fc55ac413d4f4e97f67c535a273fe3, type: 3}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[0].senderAddress
+      value: mprzybyszewski@mullerin.com
+      objectReference: {fileID: 0}
+    - target: {fileID: 2940224224925052509, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
+      propertyPath: emails.Array.data[1].senderAddress
+      value: pdhawan@mullerin.com
+      objectReference: {fileID: 0}
     - target: {fileID: 3072656589644189936, guid: 601abf6a62b1844f58f8a47ed2d86472, type: 3}
       propertyPath: m_Name
       value: Monitor

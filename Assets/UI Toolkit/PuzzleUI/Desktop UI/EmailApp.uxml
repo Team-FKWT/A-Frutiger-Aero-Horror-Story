@@ -1,0 +1,16 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <EmailAppPanel style="flex-grow: 1; background-color: rgb(180, 180, 180);">
+        <ui:Label text="Inbox" style="height: 12.5%; background-color: rgb(142, 142, 142); border-bottom-width: 2px; border-bottom-color: rgb(91, 91, 91); -unity-text-align: middle-center; -unity-font-style: bold; font-size: 36px;" />
+        <ui:VisualElement style="flex-grow: 1; flex-direction: row; min-height: 0;">
+            <ui:ScrollView name="InboxRows" style="width: 30%; border-right-width: 2px; border-right-color: rgb(91, 91, 91);" />
+            <ui:VisualElement style="flex-grow: 1; width: 70%; background-color: rgb(207, 207, 207); padding-left: 12px; padding-right: 12px; padding-top: 8px; padding-bottom: 8px;">
+                <ui:Label name="EmailSubject" style="-unity-font-style: bold; font-size: 32px; white-space: normal;" />
+                <ui:Label name="EmailSender" style="font-size: 20px; white-space: normal;" />
+                <ui:Label name="EmailDate" style="font-size: 20px; white-space: normal;" />
+                <ui:ScrollView style="flex-grow: 1; margin-top: 8px;">
+                    <ui:Label name="EmailBody" style="font-size: 20px; white-space: normal;" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </EmailAppPanel>
+</ui:UXML>

@@ -15,6 +15,7 @@ public class DesktopUIController : MonoBehaviour
     }
 
     [SerializeField] public List<DesktopItem> items;
+    [SerializeField] public List<EmailMessage> emails = new List<EmailMessage>();
 
     // Templates to instantiate
     [SerializeField] public VisualTreeAsset windowTemplate;
@@ -85,6 +86,10 @@ public class DesktopUIController : MonoBehaviour
         var securityPanel = desktopWindow.Q<SecuritySystemControlsPanel>();
         if (securityPanel != null)
             securityPanel.OnOpened(this);
+
+        var emailPanel = desktopWindow.Q<EmailAppPanel>();
+        if (emailPanel != null)
+            emailPanel.Init(emails);
     }
 
     public void SendMessengerMessage(VisualTreeAsset contents, VisualTreeAsset template, string name, string sender,
