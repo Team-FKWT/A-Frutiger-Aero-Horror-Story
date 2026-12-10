@@ -6911,8 +6911,7 @@ MonoBehaviour:
   puzzleId: S1_Keycards
   actorsToTrigger:
   - {fileID: 0}
-  objectsToHide:
-  - {fileID: 709667651}
+  objectsToHide: []
 --- !u!65 &317362387
 BoxCollider:
   m_ObjectHideFlags: 0
