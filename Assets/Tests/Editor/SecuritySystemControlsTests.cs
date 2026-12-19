@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Reflection;
 using NUnit.Framework;
@@ -49,6 +50,32 @@ public class SecuritySystemControlsTests
         UnityEngine.Object.DestroyImmediate(monitor);
         UnityEngine.Object.DestroyImmediate(progressionObject);
         SetProgressionInstance(originalProgression);
+    }
+
+    [UnityTest]
+    public IEnumerator DesktopIconsUseAConsistentColumnWidth()
+    {
+        var window = ScriptableObject.CreateInstance<EditorWindow>();
+        try
+        {
+            window.position = new Rect(0, 0, 800, 800);
+            window.Show();
+            window.rootVisualElement.Add(root);
+            yield return null;
+            yield return null;
+
+            var items = root.Q<VisualElement>("Icons").Query<DesktopItemElement>().ToList();
+            Assert.That(items.Count, Is.EqualTo(2));
+            var first = items[0].Q<VisualElement>("ItemIcon").worldBound;
+            var second = items[1].Q<VisualElement>("ItemIcon").worldBound;
+            Assert.That(first.width, Is.GreaterThan(0));
+            Assert.That(second.center.x, Is.EqualTo(first.center.x).Within(0.1f));
+            Assert.That(second.yMin, Is.GreaterThan(first.yMax));
+        }
+        finally
+        {
+            window.Close();
+        }
     }
 
     [Test]
