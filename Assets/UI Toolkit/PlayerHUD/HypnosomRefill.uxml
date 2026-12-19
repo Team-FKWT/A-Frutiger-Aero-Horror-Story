@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="RefillOverlay" picking-mode="Ignore" style="position: absolute; left: 0; right: 0; top: 0; bottom: 0; align-items: center; justify-content: flex-end; padding-bottom: 150px;">
+        <ui:VisualElement name="RefillPrompt" picking-mode="Ignore" style="display: none; align-items: center; padding: 12px 24px; background-color: rgba(12, 45, 65, 0.92); border-radius: 12px; border-width: 1px; border-color: rgb(121, 220, 242);">
+            <ui:Label text="Hypnosom Refill" picking-mode="Ignore" style="font-size: 24px; -unity-font-style: bold; color: rgb(199, 246, 255);" />
+            <ui:Label text="[E] Refill pills to 10" picking-mode="Ignore" style="font-size: 18px; color: white; margin-top: 4px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="RefillConfirmation" picking-mode="Ignore" style="display: none; align-items: center; padding: 12px 24px; background-color: rgba(12, 45, 65, 0.92); border-radius: 12px; border-width: 1px; border-color: rgb(121, 220, 242);">
+            <ui:Label text="Hypnosom Refill" picking-mode="Ignore" style="font-size: 24px; -unity-font-style: bold; color: rgb(199, 246, 255);" />
+            <ui:Label text="Pills refilled to 10." picking-mode="Ignore" style="font-size: 18px; color: white; margin-top: 4px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
