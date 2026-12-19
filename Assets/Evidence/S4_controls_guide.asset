@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06d1d80faf5840e8a74f02e1301165b1, type: 3}
+  m_Name: S4_controls_guide
+  m_EditorClassIdentifier: Assembly-CSharp::EvidenceEntry
+  entryId: S4_controls_guide
+  title: Door lock controls guide
+  description: Describes how to lock down or unlock all the perimeter exits. Should I be worried about security?
+  document: {fileID: 2800000, guid: 019c3a0fccf044512a008e6ef36b40b9, type: 3}
