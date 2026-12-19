@@ -11,6 +11,8 @@ public class KeycardUIController : MonoBehaviour
 
     [SerializeField] public PuzzleActor puzzleActor;
     [SerializeField] public int cardsRequired = 3;
+    [Tooltip("The cards to insert, in order. Only the first Cards Required entries are checked.")]
+    [SerializeField] private List<KeycardColor> requiredOrder = new() { KeycardColor.Red, KeycardColor.Green, KeycardColor.Blue };
 
     private Button redCard;
     private Button greenCard;
@@ -187,13 +189,10 @@ public class KeycardUIController : MonoBehaviour
 
     private void CheckAccess()
     {
+        // Correct when exactly the required cards were inserted, in the required order
         bool correct = (insertedCards.Count == cardsRequired);
-        if (cardsRequired >= 1)
-            correct = correct && insertedCards[0] == KeycardColor.Red;
-        if (cardsRequired >= 2)
-            correct = correct && insertedCards[1] == KeycardColor.Green;
-        if (cardsRequired >= 3)
-            correct = correct && insertedCards[2] == KeycardColor.Blue;
+        for (int i = 0; correct && i < cardsRequired; i++)
+            correct = i < requiredOrder.Count && insertedCards[i] == requiredOrder[i];
 
         if (correct)
         {
