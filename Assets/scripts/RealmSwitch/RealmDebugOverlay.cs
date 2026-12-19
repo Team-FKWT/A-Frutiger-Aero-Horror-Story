@@ -5,13 +5,15 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 #endif
 
-/// Development-only debug panel. Press the backquote key (`) to show or hide it.
-/// Shows the current realm, current segment, each puzzle's solved state, whether
-/// switching is allowed right now, the ending state, and the last few events.
-/// Press = to force the ending (skips all requirements, for testing only). It only
-/// works in a scene that has an ending screen (S3); elsewhere it is ignored, so the
-/// ending can't be started with nothing to show it and then block the real ending.
-/// Removes itself in release builds. Put it on the GameManager next to ProgressionState.
+/**
+ * Development-only debug panel. Press the backquote key (`) to show or hide it.
+ * Shows the current realm, current segment, each puzzle's solved state, whether
+ * switching is allowed right now, the ending state, and the last few events.
+ * Press = to force the ending (skips all requirements, for testing only). It only
+ * works in a scene that has an ending screen (S3); elsewhere it is ignored, so the
+ * ending can't be started with nothing to show it and then block the real ending.
+ * Removes itself in release builds. Put it on the GameManager next to ProgressionState.
+ */
 
 public class RealmDebugOverlay : MonoBehaviour
 {

@@ -1,8 +1,10 @@
 using UnityEngine;
 
-/// Shows a short message near the bottom of the screen for a few seconds.
-/// Any script can call ScreenMessage.Show("text"). It creates itself the first
-/// time it's used and survives scene loads, so nothing needs to be placed in a scene.
+/**
+ * Shows a short message near the bottom of the screen for a few seconds.
+ * Any script can call ScreenMessage.Show("text"). It creates itself the first
+ * time it's used and survives scene loads, so nothing needs to be placed in a scene.
+ */
 public class ScreenMessage : MonoBehaviour
 {
     private static ScreenMessage instance;
@@ -10,7 +12,11 @@ public class ScreenMessage : MonoBehaviour
     private float hideAt;
     private GUIStyle style;
 
-    /// Shows the message for the given number of seconds, replacing any message already showing.
+    /**
+     * Shows the message for the given number of seconds, replacing any message already showing.
+     * @param message The text to show.
+     * @param seconds How long to show it, in seconds.
+     */
     public static void Show(string message, float seconds = 3.5f)
     {
         if (instance == null)

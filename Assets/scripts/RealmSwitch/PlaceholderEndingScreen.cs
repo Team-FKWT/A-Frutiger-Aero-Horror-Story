@@ -1,12 +1,14 @@
 using UnityEngine;
 
-/// TEMPORARY stand-in for the real ending screens, laid out from Xander Puchalski's
-/// wireframe. When the ending starts, it pauses the game, frees the mouse, and
-/// shows the two choices: Escape and Comply. Picking one calls
-/// ProgressionState.ChooseEnding and shows that ending's text.
-/// The ending text is a stand-in until Andrew How and Lily Gomes write the final versions.
-/// Note: the text fields were renamed from exposeTheTruthText / remainIgnorantText so
-/// scenes pick up the new wording instead of keeping the old saved text.
+/**
+ * TEMPORARY stand-in for the real ending screens, laid out from Xander Puchalski's
+ * wireframe. When the ending starts, it pauses the game, frees the mouse, and
+ * shows the two choices: Escape and Comply. Picking one calls
+ * ProgressionState.ChooseEnding and shows that ending's text.
+ * The ending text is a stand-in until Andrew How and Lily Gomes write the final versions.
+ * Note: the text fields were renamed from exposeTheTruthText / remainIgnorantText so
+ * scenes pick up the new wording instead of keeping the old saved text.
+ */
 
 public class PlaceholderEndingScreen : MonoBehaviour
 {

@@ -1,9 +1,11 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-/// Debug fly mode for exploring scenes with blocked doors. Press F to toggle.
-/// WASD to move where you look, Space up, Left Ctrl down, Left Shift faster.
-/// Walls are ignored while flying. Turn it off (F) to walk and interact again.
+/**
+ * Debug fly mode for exploring scenes with blocked doors. Press F to toggle.
+ * WASD to move where you look, Space up, Left Ctrl down, Left Shift faster.
+ * Walls are ignored while flying. Turn it off (F) to walk and interact again.
+ */
 public class FlyMode : MonoBehaviour
 {
     [SerializeField] private Key toggleKey = Key.F;

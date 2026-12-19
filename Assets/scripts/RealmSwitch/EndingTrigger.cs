@@ -1,11 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-/// Put this on the final exit with a trigger collider. When the player walks in
-/// with every required puzzle solved and in the required segment, the ending
-/// starts. Otherwise the player sees a short message and nothing else happens,
-/// so the ending can't be reached by skipping a segment. The player object must
-/// be tagged "Player".
+/**
+ * Put this on the final exit with a trigger collider. When the player walks in
+ * with every required puzzle solved and in the required segment, the ending
+ * starts. Otherwise the player sees a short message and nothing else happens,
+ * so the ending can't be reached by skipping a segment. The player object must
+ * be tagged "Player".
+ */
  
 [RequireComponent(typeof(Collider))]
 public class EndingTrigger : MonoBehaviour
@@ -21,12 +23,16 @@ public class EndingTrigger : MonoBehaviour
     // Runs when the component is added in the editor: makes the collider a trigger.
     private void Reset() => GetComponent<Collider>().isTrigger = true;
 
-    /// Returns true if the player has everything needed to reach the ending.
-    /// @return True when every requirement is met.
+    /**
+     * Returns true if the player has everything needed to reach the ending.
+     * @return True when every requirement is met.
+     */
     public bool RequirementsMet() => GetMissingRequirement() == null;
 
-    /// Returns a short description of the first unmet requirement, or null if all are met.
-    /// @return The first missing requirement, or null.
+    /**
+     * Returns a short description of the first unmet requirement, or null if all are met.
+     * @return The first missing requirement, or null.
+     */
     public string GetMissingRequirement()
     {
         ProgressionState state = ProgressionState.Instance;

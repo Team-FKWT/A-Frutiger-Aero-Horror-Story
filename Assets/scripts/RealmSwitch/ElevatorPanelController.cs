@@ -1,18 +1,23 @@
 using UnityEngine;
 using UnityEngine.UIElements;
 
-/// Elevator floor panel, reused on every floor. Opened with E through an
-/// InteractiveViewController on the elevator (same setup as the keycard reader).
-/// Set Current Floor for the scene it's in. Each floor button can have a SegmentExit:
-/// that floor shows as locked until the exit's required puzzles are solved, and once
-/// unlocked it takes the player there. A floor with no exit just shows a message.
-/// Untick a floor's Show box to hide its button on this elevator (B2 is hidden by
-/// default, so only the hidden lab elevator shows it).
-/// The labels refresh whenever the panel opens and whenever a puzzle is solved.
-/// Put this on the object with the PanelRenderer.
+/**
+ * Elevator floor panel, reused on every floor. Opened with E through an
+ * InteractiveViewController on the elevator (same setup as the keycard reader).
+ * Set Current Floor for the scene it's in. Each floor button can have a SegmentExit:
+ * that floor shows as locked until the exit's required puzzles are solved, and once
+ * unlocked it takes the player there. A floor with no exit just shows a message.
+ * Untick a floor's Show box to hide its button on this elevator (B2 is hidden by
+ * default, so only the hidden lab elevator shows it).
+ * The labels refresh whenever the panel opens and whenever a puzzle is solved.
+ * Put this on the object with the PanelRenderer.
+ */
 public class ElevatorPanelController : MonoBehaviour
 {
-    // New floors go at the end so existing elevators keep their saved Current Floor.
+    /**
+     * The floors an elevator can serve. New floors go at the end
+     * so elevators already saved in scenes keep their Current Floor.
+     */
     public enum Floor { One, Two, B1, B2 }
 
     [Header("This elevator")]

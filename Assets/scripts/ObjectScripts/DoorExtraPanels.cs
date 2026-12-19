@@ -1,10 +1,12 @@
 using UnityEngine;
 
-/// Opens and closes extra door pieces together with a DoorController's main Door Object.
-/// Use it for doors made of more than one panel (like a double sliding glass door):
-/// put it on the same object as the DoorController and list the other panels.
-/// Whenever the main Door Object hides (door open) or shows (door closed), the extra
-/// panels do the same.
+/**
+ * Opens and closes extra door pieces together with a DoorController's main Door Object.
+ * Use it for doors made of more than one panel (like a double sliding glass door):
+ * put it on the same object as the DoorController and list the other panels.
+ * Whenever the main Door Object hides (door open) or shows (door closed), the extra
+ * panels do the same.
+ */
 public class DoorExtraPanels : MonoBehaviour
 {
     [Tooltip("The DoorController whose Door Object the extra panels follow. Leave empty to use the one on this object.")]
