@@ -1,10 +1,12 @@
 using UnityEngine;
 
-/// Makes an object exist in only one realm. In its realm it is visible and solid;
-/// in the other realm its renderers, colliders and lights are turned off, so it can
-/// act as a barrier in one realm and an open path in the other (or a platform that
-/// only exists in one realm). The object itself stays active, so it keeps listening
-/// for realm changes. Put this on the object, or on a parent to control all its children.
+/**
+ * Makes an object exist in only one realm. In its realm it is visible and solid;
+ * in the other realm its renderers, colliders and lights are turned off, so it can
+ * act as a barrier in one realm and an open path in the other (or a platform that
+ * only exists in one realm). The object itself stays active, so it keeps listening
+ * for realm changes. Put this on the object, or on a parent to control all its children.
+ */
 public class RealmDependentObject : MonoBehaviour
 {
     [Tooltip("The realm this object exists in. In the other realm it is invisible and can be walked through.")]
@@ -15,10 +17,14 @@ public class RealmDependentObject : MonoBehaviour
     private Light[] lights;
     private bool subscribed;
 
-    /// The realm this object exists in.
+    /**
+     * The realm this object exists in.
+     */
     public Realm ExistsIn => existsIn;
 
-    /// True if the object is currently visible and solid.
+    /**
+     * True if the object is currently visible and solid.
+     */
     public bool IsPresent { get; private set; }
 
     private void Awake()

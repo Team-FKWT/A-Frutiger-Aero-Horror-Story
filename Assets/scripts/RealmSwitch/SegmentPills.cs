@@ -1,9 +1,11 @@
 using UnityEngine;
 
-/// Shows the player's pill count on screen. The count itself lives in ProgressionState,
-/// which survives scene loads, so pills carry over from segment to segment. Pills are
-/// gained by picking things up (e.g. a PuzzlePickup with Pills Given set).
-/// Put one on the GameManager in each playable segment scene.
+/**
+ * Shows the player's pill count on screen. The count itself lives in ProgressionState,
+ * which survives scene loads, so pills carry over from segment to segment. Pills are
+ * gained by picking things up (e.g. a PuzzlePickup with Pills Given set).
+ * Put one on the GameManager in each playable segment scene.
+ */
 public class SegmentPills : MonoBehaviour
 {
     [Tooltip("Testing only: set the pill count to Starting Pills whenever this scene loads. Leave off for normal play, so pills carry over.")]

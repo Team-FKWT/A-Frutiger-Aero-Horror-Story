@@ -2,9 +2,11 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// Shows a short Windows XP-style dialog while the player crosses into the new realm.
-/// Put this on the same GameObject as ProgressionState. It builds its own overlay,
-/// so the only optional scene setup is assigning custom transition sounds.
+/**
+ * Shows a short Windows XP-style dialog while the player crosses into the new realm.
+ * Put this on the same GameObject as ProgressionState. It builds its own overlay,
+ * so the only optional scene setup is assigning custom transition sounds.
+ */
 public class SwitchTransitionFeedback : MonoBehaviour
 {
     [Header("Transition")]

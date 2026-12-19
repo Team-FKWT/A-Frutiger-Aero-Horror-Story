@@ -1,9 +1,11 @@
 using UnityEngine;
 
-/// The visible marker for a switch point. Shows one color while the switch point
-/// is locked and another once it is unlocked, and plays a chime at the moment the
-/// player solves the puzzle that unlocks it. Put this on an object with a Renderer
-/// and drag the SwitchPoint it belongs to into the Switch Point slot.
+/**
+ * The visible marker for a switch point. Shows one color while the switch point
+ * is locked and another once it is unlocked, and plays a chime at the moment the
+ * player solves the puzzle that unlocks it. Put this on an object with a Renderer
+ * and drag the SwitchPoint it belongs to into the Switch Point slot.
+ */
 [RequireComponent(typeof(Renderer))]
 public class SwitchPointMarker : MonoBehaviour
 {

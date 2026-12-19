@@ -1,13 +1,15 @@
 using UnityEngine;
 using UnityEngine.UIElements;
 
-/// Login screen puzzle for an office workstation. The player types a password
-/// (found elsewhere in the level); the right one marks the puzzle solved in
-/// ProgressionState and shows a message that points them to their next goal.
-/// Works on a computer screen (ComputerController, world-space panel) or as an
-/// overlay (InteractiveViewController, screen-space panel). Put this on the
-/// object with the PanelRenderer. After a correct login the screen switches to a
-/// simple desktop with the success message in a notice window.
+/**
+ * Login screen puzzle for an office workstation. The player types a password
+ * (found elsewhere in the level); the right one marks the puzzle solved in
+ * ProgressionState and shows a message that points them to their next goal.
+ * Works on a computer screen (ComputerController, world-space panel) or as an
+ * overlay (InteractiveViewController, screen-space panel). Put this on the
+ * object with the PanelRenderer. After a correct login the screen switches to a
+ * simple desktop with the success message in a notice window.
+ */
 public class LoginUIController : MonoBehaviour
 {
     [Header("Progression")]

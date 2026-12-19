@@ -2,10 +2,12 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// "Reality resists" feedback. When a switch attempt is refused, TV static
-/// fades in over the screen, holds, and fades out, with a matching static hiss.
-/// Put this on the same GameObject as ProgressionState. It builds its own
-/// overlay and sound, so no scene setup is needed.
+/**
+ * "Reality resists" feedback. When a switch attempt is refused, TV static
+ * fades in over the screen, holds, and fades out, with a matching static hiss.
+ * Put this on the same GameObject as ProgressionState. It builds its own
+ * overlay and sound, so no scene setup is needed.
+ */
  
 public class SwitchDeniedFeedback : MonoBehaviour
 {

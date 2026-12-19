@@ -1,12 +1,14 @@
 using UnityEngine;
 using UnityEngine.UIElements;
 
-/// Three-dial combo lock puzzle for the lab. Uses the team's ComboLockUI screen, but is a
-/// separate script from ComboLockUIController, so changes here never affect that one.
-/// The right combination marks the puzzle solved in ProgressionState, optionally triggers
-/// a PuzzleActor, shows a message, closes the view and hides the lock. If the puzzle is
-/// already solved when the scene loads (e.g. after a stealth reset), the lock starts hidden.
-/// Put this on the object with the PanelRenderer (the child of the lock body).
+/**
+ * Three-dial combo lock puzzle for the lab. Uses the team's ComboLockUI screen, but is a
+ * separate script from ComboLockUIController, so changes here never affect that one.
+ * The right combination marks the puzzle solved in ProgressionState, optionally triggers
+ * a PuzzleActor, shows a message, closes the view and hides the lock. If the puzzle is
+ * already solved when the scene loads (e.g. after a stealth reset), the lock starts hidden.
+ * Put this on the object with the PanelRenderer (the child of the lock body).
+ */
 public class LabComboLockController : MonoBehaviour
 {
     [Header("Puzzle")]

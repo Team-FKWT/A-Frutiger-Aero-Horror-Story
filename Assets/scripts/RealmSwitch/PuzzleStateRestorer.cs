@@ -1,12 +1,14 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-/// Puts a scene back into its "already solved" state when it loads. Use it for puzzles
-/// whose own scripts don't restore themselves (like the S1 keycard reader), so that after
-/// a stealth reset reloads the scene, nothing looks undone and nothing has to be repeated.
-/// If the puzzle is solved: every listed PuzzleActor is triggered again (e.g. unlocking a
-/// door) and every listed object is hidden (e.g. a keycard that was already picked up).
-/// Put it on any object in the scene, such as GameManager.
+/**
+ * Puts a scene back into its "already solved" state when it loads. Use it for puzzles
+ * whose own scripts don't restore themselves (like the S1 keycard reader), so that after
+ * a stealth reset reloads the scene, nothing looks undone and nothing has to be repeated.
+ * If the puzzle is solved: every listed PuzzleActor is triggered again (e.g. unlocking a
+ * door) and every listed object is hidden (e.g. a keycard that was already picked up).
+ * Put it on any object in the scene, such as GameManager.
+ */
 public class PuzzleStateRestorer : MonoBehaviour
 {
     [Tooltip("The puzzle to check, e.g. S1_Keycards.")]

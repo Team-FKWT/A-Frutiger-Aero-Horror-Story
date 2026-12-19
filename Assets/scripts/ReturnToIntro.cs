@@ -2,9 +2,11 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
-/// Sends the player back to the intro menu.
-/// On the player: press the menu key from anywhere in the level.
-/// On a cube with a trigger collider: walking into it returns to the menu.
+/**
+ * Sends the player back to the intro menu.
+ * On the player: press the menu key from anywhere in the level.
+ * On a cube with a trigger collider: walking into it returns to the menu.
+ */
 public class ReturnToIntro : MonoBehaviour
 {
     [SerializeField] private string introScene = "IntroScreen";
@@ -27,6 +29,10 @@ public class ReturnToIntro : MonoBehaviour
             GoToIntro();
     }
 
+    /**
+     * Loads the intro menu and clears the carried-over progress so the next run starts fresh.
+     * Unfreezes time first in case an ending screen paused the game. Safe to call more than once.
+     */
     public void GoToIntro()
     {
         if (leaving) return;

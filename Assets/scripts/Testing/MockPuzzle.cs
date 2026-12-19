@@ -1,7 +1,9 @@
 using UnityEngine;
 
-/// TEST ONLY. Stands in for a real puzzle. When the player walks into this
-/// object, it tells ProgressionState the puzzle is solved and turns green.
+/**
+ * TEST ONLY. Stands in for a real puzzle. When the player walks into this
+ * object, it tells ProgressionState the puzzle is solved and turns green.
+ */
  
 [RequireComponent(typeof(Collider))]
 public class MockPuzzle : MonoBehaviour
