@@ -44,6 +44,10 @@ public class PauseMenuController : MonoBehaviour
         // When exit is clicked, load IntroMenu scene
         exitButton.clicked += () =>
         {
+            // Clear the carried-over progress so the next run starts fresh (same as pressing M)
+            Time.timeScale = 1f;
+            if (ProgressionState.Instance != null)
+                Destroy(ProgressionState.Instance.gameObject);
             // Tell controller to load the scene
             loadingScreenPanel.GetComponent<LoadingScreenController>().sceneName = introScene;
             loadingScreenPanel.SetActive(true);

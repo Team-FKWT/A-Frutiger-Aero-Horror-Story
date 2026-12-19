@@ -13,7 +13,7 @@ public class PlaceholderEndingScreen : MonoBehaviour
     [TextArea(3, 6)]
     [SerializeField]
     private string escapeText =
-        "You shut down the data center and walk out through the emergency exit with the evidence. You know the truth about Hypnosom now, and Müllerin knows you know.";
+        "You shut down the data center and walk out through the emergency exit with the evidence. You know the truth about Hypnosom now, and M\u00fcllerin knows you know.";
     [TextArea(3, 6)]
     [SerializeField]
     private string complyText =
