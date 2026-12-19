@@ -3520,6 +3520,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DoorController
   isLocked: 0
   isOpen: 0
+  openSound: {fileID: 0}
+  closeSound: {fileID: 0}
+  soundVolume: 0.7
   doorObject: {fileID: 1539029489}
 --- !u!65 &367346953
 BoxCollider:
@@ -9018,7 +9021,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 7056686328576368171, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
+      insertIndex: 0
+      addedObject: {fileID: 1592329573}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
 --- !u!114 &983126917 stripped
@@ -9032,6 +9038,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 85495f9801234e49b6a391d515bfac2e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EvidenceLog
+--- !u!4 &983126918 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7056686328576368171, guid: 3841e06410581b44b86f9e4e5bb70925, type: 3}
+  m_PrefabInstance: {fileID: 983126916}
+  m_PrefabAsset: {fileID: 0}
 --- !u!64 &998041055
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -11381,6 +11392,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DoorController
   isLocked: 1
   isOpen: 0
+  openSound: {fileID: 0}
+  closeSound: {fileID: 0}
+  soundVolume: 0.7
   doorObject: {fileID: 2037194925214003283}
 --- !u!65 &1230937500
 BoxCollider:
@@ -11692,6 +11706,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EvidenceInteraction
   log: {fileID: 983126917}
   entry: {fileID: 11400000, guid: f18d1a84d6594386a71226f999239b51, type: 2}
+  reader: {fileID: 0}
 --- !u!1 &1243444794
 GameObject:
   m_ObjectHideFlags: 0
@@ -12482,6 +12497,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DoorController
   isLocked: 1
   isOpen: 0
+  openSound: {fileID: 0}
+  closeSound: {fileID: 0}
+  soundVolume: 0.7
   doorObject: {fileID: 1033560332}
 --- !u!65 &1358620718
 BoxCollider:
@@ -14401,6 +14419,135 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -868156685050468810, guid: a86ecd511b7e1614b9a6cbd8466f4c5d, type: 3}
+--- !u!1 &1592329572
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1592329573}
+  - component: {fileID: 1592329574}
+  m_Layer: 0
+  m_Name: Office Ambience
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1592329573
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592329572}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.39914, y: 4.62256, z: -6.43224}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 983126918}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &1592329574
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592329572}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 09d2347510e109942a6d4fb101f9f36e, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.4
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!64 &1598978222
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -22175,8 +22322,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -23671,8 +23816,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -24416,8 +24559,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -25710,8 +25851,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -25854,8 +25993,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -26047,8 +26184,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -26523,8 +26658,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -26703,8 +26836,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -26899,8 +27030,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -27130,8 +27259,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -27309,8 +27436,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -27545,8 +27670,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -27824,8 +27947,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -28261,8 +28382,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -28412,8 +28531,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -28563,8 +28680,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -29318,8 +29433,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -29712,8 +29825,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -29861,8 +29972,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
@@ -30175,8 +30284,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90a341071b813f8e0956095bf63ce219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveDoor
-  interactionDistance: 3
-  interactKey: 101
   openSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   closeSound: {fileID: 8300000, guid: 0692ffe04aa85304da4f9784012648e8, type: 3}
   soundVolume: 0.7
